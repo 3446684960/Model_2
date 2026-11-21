@@ -26,7 +26,18 @@ def pixel_shuffle(tensor, scale_factor):
     return tensor.reshape(num, output_channels, height * scale_factor, width * scale_factor)
 
 
-def msfa_filter(data, msfa_pattern):
+def msfa_crosstalk_matrix(num_bands, sigma):
+    bands = numpy.arange(num_bands)
+    distance = bands[:, None] - bands[None, :]
+
+    # 每行对应一个滤光片，只保留中心及左右各两个波段。
+    response = numpy.exp(-0.5 * (distance / sigma) ** 2)
+    response[numpy.abs(distance) > 2] = 0
+    response /= response.sum(axis=1, keepdims=True)
+    return response.astype(numpy.float32)
+
+
+def msfa_filter(data, msfa_pattern, spectral_response=None):
     height, width, num_bands = data.shape
     pattern_height, pattern_width = msfa_pattern.shape
 
@@ -40,7 +51,11 @@ def msfa_filter(data, msfa_pattern):
     for row in range(pattern_height):
         for col in range(pattern_width):
             band = int(msfa_pattern[row, col])
-            mosaic[row::pattern_height, col::pattern_width, 0] = data[row::pattern_height, col::pattern_width, band]
+            samples = data[row::pattern_height, col::pattern_width]
+            if spectral_response is None:
+                mosaic[row::pattern_height, col::pattern_width, 0] = samples[..., band]
+            else:
+                mosaic[row::pattern_height, col::pattern_width, 0] = samples @ spectral_response[band]
 
     return mosaic
 
@@ -82,12 +97,18 @@ def resolve_split_path(data_path, dataset, split):
 
 class MakeSimulateDataset(Dataset):
     def __init__(self, args, type="train"):
-        cache_path = os.path.join(args.cache_path, type + "_cache.pkl")
+        sigma = getattr(args, "msfa_crosstalk_sigma", 0.0)
+        if not math.isfinite(sigma) or sigma < 0:
+            raise ValueError("msfa_crosstalk_sigma must be non-negative and finite.")
+        cache_suffix = f"_msfa_sigma_{sigma}" if sigma > 0 else ""
+        cache_path = os.path.join(args.cache_path, type + cache_suffix + "_cache.pkl")
+
         if not os.path.exists(cache_path):
             self.mosaic, self.pan, self.hrms = [], [], []
             base_path = resolve_split_path(args.data_path, args.dataset, type)
             print("Cache file not found. Generate it from: ", base_path)
             hrms_imgs = sorted(os.listdir(base_path))
+            spectral_response = msfa_crosstalk_matrix(args.msfa_size ** 2, sigma) if sigma > 0 else None
 
             if type == "train":
                 numpy.random.seed(42)
@@ -118,8 +139,8 @@ class MakeSimulateDataset(Dataset):
                 lrms_tensor = torch.nn.functional.avg_pool2d(ms_tensor, args.spatial_ratio, args.spatial_ratio)
                 lrms = lrms_tensor[0].permute(1, 2, 0).numpy()
 
-                # mosaicing
-                mosaic = msfa_filter(lrms, MSFA)
+                # 同一空间位置的光谱按滤光片响应加权，再生成 Mosaic。
+                mosaic = msfa_filter(lrms, MSFA, spectral_response)
 
                 # adding noise, numpy.random.seed(42)
                 std = numpy.random.uniform(args.noise_level[0], args.noise_level[1])
