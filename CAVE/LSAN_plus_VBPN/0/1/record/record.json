@@ -1,0 +1,7002 @@
+[
+  {
+    "epoch": 1,
+    "psnr": 27.06472047170003,
+    "best_psnr": 27.06472047170003,
+    "best_epoch": 1,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 2,
+    "psnr": 27.111023902893066,
+    "best_psnr": 27.111023902893066,
+    "best_epoch": 2,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 3,
+    "psnr": 27.11455472310384,
+    "best_psnr": 27.11455472310384,
+    "best_epoch": 3,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 4,
+    "psnr": 27.11871576309204,
+    "best_psnr": 27.11871576309204,
+    "best_epoch": 4,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 5,
+    "psnr": 27.122097969055176,
+    "best_psnr": 27.122097969055176,
+    "best_epoch": 5,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 6,
+    "psnr": 27.12360493342082,
+    "best_psnr": 27.12360493342082,
+    "best_epoch": 6,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 7,
+    "psnr": 27.124869028727215,
+    "best_psnr": 27.124869028727215,
+    "best_epoch": 7,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 8,
+    "psnr": 27.125955899556477,
+    "best_psnr": 27.125955899556477,
+    "best_epoch": 8,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 9,
+    "psnr": 27.1277117729187,
+    "best_psnr": 27.1277117729187,
+    "best_epoch": 9,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 10,
+    "psnr": 27.12964677810669,
+    "best_psnr": 27.12964677810669,
+    "best_epoch": 10,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 11,
+    "psnr": 27.130452791849773,
+    "best_psnr": 27.130452791849773,
+    "best_epoch": 11,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 12,
+    "psnr": 27.1346648534139,
+    "best_psnr": 27.1346648534139,
+    "best_epoch": 12,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 13,
+    "psnr": 27.134969393412273,
+    "best_psnr": 27.134969393412273,
+    "best_epoch": 13,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 14,
+    "psnr": 27.137787501017254,
+    "best_psnr": 27.137787501017254,
+    "best_epoch": 14,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 15,
+    "psnr": 27.139914353688557,
+    "best_psnr": 27.139914353688557,
+    "best_epoch": 15,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 16,
+    "psnr": 27.14123519261678,
+    "best_psnr": 27.14123519261678,
+    "best_epoch": 16,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 17,
+    "psnr": 27.146604379018147,
+    "best_psnr": 27.146604379018147,
+    "best_epoch": 17,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 18,
+    "psnr": 27.150239149729412,
+    "best_psnr": 27.150239149729412,
+    "best_epoch": 18,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 19,
+    "psnr": 27.153462409973145,
+    "best_psnr": 27.153462409973145,
+    "best_epoch": 19,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 20,
+    "psnr": 27.159387747446697,
+    "best_psnr": 27.159387747446697,
+    "best_epoch": 20,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 21,
+    "psnr": 27.157535870869953,
+    "best_psnr": 27.159387747446697,
+    "best_epoch": 20,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 22,
+    "psnr": 27.16878382364909,
+    "best_psnr": 27.16878382364909,
+    "best_epoch": 22,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 23,
+    "psnr": 27.17132298151652,
+    "best_psnr": 27.17132298151652,
+    "best_epoch": 23,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 24,
+    "psnr": 27.18852710723877,
+    "best_psnr": 27.18852710723877,
+    "best_epoch": 24,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 25,
+    "psnr": 27.197901089986164,
+    "best_psnr": 27.197901089986164,
+    "best_epoch": 25,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 26,
+    "psnr": 27.197633107503254,
+    "best_psnr": 27.197901089986164,
+    "best_epoch": 25,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 27,
+    "psnr": 27.225279331207275,
+    "best_psnr": 27.225279331207275,
+    "best_epoch": 27,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 28,
+    "psnr": 27.226552963256836,
+    "best_psnr": 27.226552963256836,
+    "best_epoch": 28,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 29,
+    "psnr": 27.277942816416424,
+    "best_psnr": 27.277942816416424,
+    "best_epoch": 29,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 30,
+    "psnr": 27.265521208445232,
+    "best_psnr": 27.277942816416424,
+    "best_epoch": 29,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 31,
+    "psnr": 27.274341742197674,
+    "best_psnr": 27.277942816416424,
+    "best_epoch": 29,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 32,
+    "psnr": 27.278985182444256,
+    "best_psnr": 27.278985182444256,
+    "best_epoch": 32,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 33,
+    "psnr": 27.29273573557536,
+    "best_psnr": 27.29273573557536,
+    "best_epoch": 33,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 34,
+    "psnr": 27.2999742825826,
+    "best_psnr": 27.2999742825826,
+    "best_epoch": 34,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 35,
+    "psnr": 27.324276447296143,
+    "best_psnr": 27.324276447296143,
+    "best_epoch": 35,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 36,
+    "psnr": 27.321234226226807,
+    "best_psnr": 27.324276447296143,
+    "best_epoch": 35,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 37,
+    "psnr": 27.35270611445109,
+    "best_psnr": 27.35270611445109,
+    "best_epoch": 37,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 38,
+    "psnr": 27.34301010767619,
+    "best_psnr": 27.35270611445109,
+    "best_epoch": 37,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 39,
+    "psnr": 27.350680987040203,
+    "best_psnr": 27.35270611445109,
+    "best_epoch": 37,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 40,
+    "psnr": 27.375543753306072,
+    "best_psnr": 27.375543753306072,
+    "best_epoch": 40,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 41,
+    "psnr": 27.389389673868816,
+    "best_psnr": 27.389389673868816,
+    "best_epoch": 41,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 42,
+    "psnr": 27.38507668177287,
+    "best_psnr": 27.389389673868816,
+    "best_epoch": 41,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 43,
+    "psnr": 27.403417587280273,
+    "best_psnr": 27.403417587280273,
+    "best_epoch": 43,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 44,
+    "psnr": 27.421996593475342,
+    "best_psnr": 27.421996593475342,
+    "best_epoch": 44,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 45,
+    "psnr": 27.440872351328533,
+    "best_psnr": 27.440872351328533,
+    "best_epoch": 45,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 46,
+    "psnr": 27.440653165181477,
+    "best_psnr": 27.440872351328533,
+    "best_epoch": 45,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 47,
+    "psnr": 27.44659725824992,
+    "best_psnr": 27.44659725824992,
+    "best_epoch": 47,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 48,
+    "psnr": 27.47040780385335,
+    "best_psnr": 27.47040780385335,
+    "best_epoch": 48,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 49,
+    "psnr": 27.484779834747314,
+    "best_psnr": 27.484779834747314,
+    "best_epoch": 49,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 50,
+    "psnr": 27.487383365631104,
+    "best_psnr": 27.487383365631104,
+    "best_epoch": 50,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 51,
+    "psnr": 27.485881487528484,
+    "best_psnr": 27.487383365631104,
+    "best_epoch": 50,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 52,
+    "psnr": 27.523804505666096,
+    "best_psnr": 27.523804505666096,
+    "best_epoch": 52,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 53,
+    "psnr": 27.542898019154865,
+    "best_psnr": 27.542898019154865,
+    "best_epoch": 53,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 54,
+    "psnr": 27.534512042999268,
+    "best_psnr": 27.542898019154865,
+    "best_epoch": 53,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 55,
+    "psnr": 27.55195728937785,
+    "best_psnr": 27.55195728937785,
+    "best_epoch": 55,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 56,
+    "psnr": 27.56725804011027,
+    "best_psnr": 27.56725804011027,
+    "best_epoch": 56,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 57,
+    "psnr": 27.608073234558105,
+    "best_psnr": 27.608073234558105,
+    "best_epoch": 57,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 58,
+    "psnr": 27.585633277893066,
+    "best_psnr": 27.608073234558105,
+    "best_epoch": 57,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 59,
+    "psnr": 27.616485754648846,
+    "best_psnr": 27.616485754648846,
+    "best_epoch": 59,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 60,
+    "psnr": 27.638164202372234,
+    "best_psnr": 27.638164202372234,
+    "best_epoch": 60,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 61,
+    "psnr": 27.648985703786213,
+    "best_psnr": 27.648985703786213,
+    "best_epoch": 61,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 62,
+    "psnr": 27.649079004923504,
+    "best_psnr": 27.649079004923504,
+    "best_epoch": 62,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 63,
+    "psnr": 27.68406915664673,
+    "best_psnr": 27.68406915664673,
+    "best_epoch": 63,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 64,
+    "psnr": 27.693907737731934,
+    "best_psnr": 27.693907737731934,
+    "best_epoch": 64,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 65,
+    "psnr": 27.691282272338867,
+    "best_psnr": 27.693907737731934,
+    "best_epoch": 64,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 66,
+    "psnr": 27.695603529612224,
+    "best_psnr": 27.695603529612224,
+    "best_epoch": 66,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 67,
+    "psnr": 27.710639635721844,
+    "best_psnr": 27.710639635721844,
+    "best_epoch": 67,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 68,
+    "psnr": 27.705077012379963,
+    "best_psnr": 27.710639635721844,
+    "best_epoch": 67,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 69,
+    "psnr": 27.747759024302166,
+    "best_psnr": 27.747759024302166,
+    "best_epoch": 69,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 70,
+    "psnr": 27.75802214940389,
+    "best_psnr": 27.75802214940389,
+    "best_epoch": 70,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 71,
+    "psnr": 27.761940320332844,
+    "best_psnr": 27.761940320332844,
+    "best_epoch": 71,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 72,
+    "psnr": 27.79163869222005,
+    "best_psnr": 27.79163869222005,
+    "best_epoch": 72,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 73,
+    "psnr": 27.79879903793335,
+    "best_psnr": 27.79879903793335,
+    "best_epoch": 73,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 74,
+    "psnr": 27.803714275360107,
+    "best_psnr": 27.803714275360107,
+    "best_epoch": 74,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 75,
+    "psnr": 27.801794687906902,
+    "best_psnr": 27.803714275360107,
+    "best_epoch": 74,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 76,
+    "psnr": 27.837262948354084,
+    "best_psnr": 27.837262948354084,
+    "best_epoch": 76,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 77,
+    "psnr": 27.861828645070393,
+    "best_psnr": 27.861828645070393,
+    "best_epoch": 77,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 78,
+    "psnr": 27.869057337443035,
+    "best_psnr": 27.869057337443035,
+    "best_epoch": 78,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 79,
+    "psnr": 27.873908678690594,
+    "best_psnr": 27.873908678690594,
+    "best_epoch": 79,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 80,
+    "psnr": 27.895687739054363,
+    "best_psnr": 27.895687739054363,
+    "best_epoch": 80,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 81,
+    "psnr": 27.909005959828693,
+    "best_psnr": 27.909005959828693,
+    "best_epoch": 81,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 82,
+    "psnr": 27.9305256207784,
+    "best_psnr": 27.9305256207784,
+    "best_epoch": 82,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 83,
+    "psnr": 27.902708848317463,
+    "best_psnr": 27.9305256207784,
+    "best_epoch": 82,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 84,
+    "psnr": 27.93754466374715,
+    "best_psnr": 27.93754466374715,
+    "best_epoch": 84,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 85,
+    "psnr": 27.9546480178833,
+    "best_psnr": 27.9546480178833,
+    "best_epoch": 85,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 86,
+    "psnr": 27.97554858525594,
+    "best_psnr": 27.97554858525594,
+    "best_epoch": 86,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 87,
+    "psnr": 27.98511012395223,
+    "best_psnr": 27.98511012395223,
+    "best_epoch": 87,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 88,
+    "psnr": 27.992656389872234,
+    "best_psnr": 27.992656389872234,
+    "best_epoch": 88,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 89,
+    "psnr": 28.008382320404053,
+    "best_psnr": 28.008382320404053,
+    "best_epoch": 89,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 90,
+    "psnr": 28.01323175430298,
+    "best_psnr": 28.01323175430298,
+    "best_epoch": 90,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 91,
+    "psnr": 28.029438495635986,
+    "best_psnr": 28.029438495635986,
+    "best_epoch": 91,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 92,
+    "psnr": 28.05019521713257,
+    "best_psnr": 28.05019521713257,
+    "best_epoch": 92,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 93,
+    "psnr": 28.05935875574748,
+    "best_psnr": 28.05935875574748,
+    "best_epoch": 93,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 94,
+    "psnr": 28.085066000620525,
+    "best_psnr": 28.085066000620525,
+    "best_epoch": 94,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 95,
+    "psnr": 28.0885812441508,
+    "best_psnr": 28.0885812441508,
+    "best_epoch": 95,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 96,
+    "psnr": 28.08198340733846,
+    "best_psnr": 28.0885812441508,
+    "best_epoch": 95,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 97,
+    "psnr": 28.111414114634197,
+    "best_psnr": 28.111414114634197,
+    "best_epoch": 97,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 98,
+    "psnr": 28.114323139190674,
+    "best_psnr": 28.114323139190674,
+    "best_epoch": 98,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 99,
+    "psnr": 28.137719949086506,
+    "best_psnr": 28.137719949086506,
+    "best_epoch": 99,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 100,
+    "psnr": 28.135019461313885,
+    "best_psnr": 28.137719949086506,
+    "best_epoch": 99,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 101,
+    "psnr": 28.159087816874187,
+    "best_psnr": 28.159087816874187,
+    "best_epoch": 101,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 102,
+    "psnr": 28.146132628122967,
+    "best_psnr": 28.159087816874187,
+    "best_epoch": 101,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 103,
+    "psnr": 28.157386779785156,
+    "best_psnr": 28.159087816874187,
+    "best_epoch": 101,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 104,
+    "psnr": 28.163731733957928,
+    "best_psnr": 28.163731733957928,
+    "best_epoch": 104,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 105,
+    "psnr": 28.164430459340412,
+    "best_psnr": 28.164430459340412,
+    "best_epoch": 105,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 106,
+    "psnr": 28.17883030573527,
+    "best_psnr": 28.17883030573527,
+    "best_epoch": 106,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 107,
+    "psnr": 28.191962718963623,
+    "best_psnr": 28.191962718963623,
+    "best_epoch": 107,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 108,
+    "psnr": 28.205907821655273,
+    "best_psnr": 28.205907821655273,
+    "best_epoch": 108,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 109,
+    "psnr": 28.21227232615153,
+    "best_psnr": 28.21227232615153,
+    "best_epoch": 109,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 110,
+    "psnr": 28.226316610972088,
+    "best_psnr": 28.226316610972088,
+    "best_epoch": 110,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 111,
+    "psnr": 28.22775952021281,
+    "best_psnr": 28.22775952021281,
+    "best_epoch": 111,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 112,
+    "psnr": 28.25492795308431,
+    "best_psnr": 28.25492795308431,
+    "best_epoch": 112,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 113,
+    "psnr": 28.25355625152588,
+    "best_psnr": 28.25492795308431,
+    "best_epoch": 112,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 114,
+    "psnr": 28.249152024586994,
+    "best_psnr": 28.25492795308431,
+    "best_epoch": 112,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 115,
+    "psnr": 28.262497107187908,
+    "best_psnr": 28.262497107187908,
+    "best_epoch": 115,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 116,
+    "psnr": 28.25344244639079,
+    "best_psnr": 28.262497107187908,
+    "best_epoch": 115,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 117,
+    "psnr": 28.280107021331787,
+    "best_psnr": 28.280107021331787,
+    "best_epoch": 117,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 118,
+    "psnr": 28.26872380574544,
+    "best_psnr": 28.280107021331787,
+    "best_epoch": 117,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 119,
+    "psnr": 28.304306189219158,
+    "best_psnr": 28.304306189219158,
+    "best_epoch": 119,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 120,
+    "psnr": 28.264579614003498,
+    "best_psnr": 28.304306189219158,
+    "best_epoch": 119,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 121,
+    "psnr": 28.294267018636067,
+    "best_psnr": 28.304306189219158,
+    "best_epoch": 119,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 122,
+    "psnr": 28.302485942840576,
+    "best_psnr": 28.304306189219158,
+    "best_epoch": 119,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 123,
+    "psnr": 28.289287090301514,
+    "best_psnr": 28.304306189219158,
+    "best_epoch": 119,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 124,
+    "psnr": 28.315840085347492,
+    "best_psnr": 28.315840085347492,
+    "best_epoch": 124,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 125,
+    "psnr": 28.32761589686076,
+    "best_psnr": 28.32761589686076,
+    "best_epoch": 125,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 126,
+    "psnr": 28.293562571207683,
+    "best_psnr": 28.32761589686076,
+    "best_epoch": 125,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 127,
+    "psnr": 28.34249226252238,
+    "best_psnr": 28.34249226252238,
+    "best_epoch": 127,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 128,
+    "psnr": 28.333855311075848,
+    "best_psnr": 28.34249226252238,
+    "best_epoch": 127,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 129,
+    "psnr": 28.342386722564697,
+    "best_psnr": 28.34249226252238,
+    "best_epoch": 127,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 130,
+    "psnr": 28.370742956797283,
+    "best_psnr": 28.370742956797283,
+    "best_epoch": 130,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 131,
+    "psnr": 28.36863422393799,
+    "best_psnr": 28.370742956797283,
+    "best_epoch": 130,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 132,
+    "psnr": 28.385467688242596,
+    "best_psnr": 28.385467688242596,
+    "best_epoch": 132,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 133,
+    "psnr": 28.326452891031902,
+    "best_psnr": 28.385467688242596,
+    "best_epoch": 132,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 134,
+    "psnr": 28.363402207692463,
+    "best_psnr": 28.385467688242596,
+    "best_epoch": 132,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 135,
+    "psnr": 28.361838817596436,
+    "best_psnr": 28.385467688242596,
+    "best_epoch": 132,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 136,
+    "psnr": 28.382306734720867,
+    "best_psnr": 28.385467688242596,
+    "best_epoch": 132,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 137,
+    "psnr": 28.392428716023762,
+    "best_psnr": 28.392428716023762,
+    "best_epoch": 137,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 138,
+    "psnr": 28.412888367970783,
+    "best_psnr": 28.412888367970783,
+    "best_epoch": 138,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 139,
+    "psnr": 28.40133794148763,
+    "best_psnr": 28.412888367970783,
+    "best_epoch": 138,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 140,
+    "psnr": 28.415446758270264,
+    "best_psnr": 28.415446758270264,
+    "best_epoch": 140,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 141,
+    "psnr": 28.412439505259197,
+    "best_psnr": 28.415446758270264,
+    "best_epoch": 140,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 142,
+    "psnr": 28.427753448486328,
+    "best_psnr": 28.427753448486328,
+    "best_epoch": 142,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 143,
+    "psnr": 28.43352524439494,
+    "best_psnr": 28.43352524439494,
+    "best_epoch": 143,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 144,
+    "psnr": 28.43457047144572,
+    "best_psnr": 28.43457047144572,
+    "best_epoch": 144,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 145,
+    "psnr": 28.426630814870197,
+    "best_psnr": 28.43457047144572,
+    "best_epoch": 144,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 146,
+    "psnr": 28.442423820495605,
+    "best_psnr": 28.442423820495605,
+    "best_epoch": 146,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 147,
+    "psnr": 28.443748474121094,
+    "best_psnr": 28.443748474121094,
+    "best_epoch": 147,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 148,
+    "psnr": 28.462007999420166,
+    "best_psnr": 28.462007999420166,
+    "best_epoch": 148,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 149,
+    "psnr": 28.456045786539715,
+    "best_psnr": 28.462007999420166,
+    "best_epoch": 148,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 150,
+    "psnr": 28.485619862874348,
+    "best_psnr": 28.485619862874348,
+    "best_epoch": 150,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 151,
+    "psnr": 28.479393641153973,
+    "best_psnr": 28.485619862874348,
+    "best_epoch": 150,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 152,
+    "psnr": 28.472286542256672,
+    "best_psnr": 28.485619862874348,
+    "best_epoch": 150,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 153,
+    "psnr": 28.480066776275635,
+    "best_psnr": 28.485619862874348,
+    "best_epoch": 150,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 154,
+    "psnr": 28.476301670074463,
+    "best_psnr": 28.485619862874348,
+    "best_epoch": 150,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 155,
+    "psnr": 28.495100498199463,
+    "best_psnr": 28.495100498199463,
+    "best_epoch": 155,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 156,
+    "psnr": 28.509533564249676,
+    "best_psnr": 28.509533564249676,
+    "best_epoch": 156,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 157,
+    "psnr": 28.51544729868571,
+    "best_psnr": 28.51544729868571,
+    "best_epoch": 157,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 158,
+    "psnr": 28.514225641886394,
+    "best_psnr": 28.51544729868571,
+    "best_epoch": 157,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 159,
+    "psnr": 28.524370352427166,
+    "best_psnr": 28.524370352427166,
+    "best_epoch": 159,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 160,
+    "psnr": 28.539421399434406,
+    "best_psnr": 28.539421399434406,
+    "best_epoch": 160,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 161,
+    "psnr": 28.54353602727254,
+    "best_psnr": 28.54353602727254,
+    "best_epoch": 161,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 162,
+    "psnr": 28.54050588607788,
+    "best_psnr": 28.54353602727254,
+    "best_epoch": 161,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 163,
+    "psnr": 28.549594243367512,
+    "best_psnr": 28.549594243367512,
+    "best_epoch": 163,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 164,
+    "psnr": 28.559645811716717,
+    "best_psnr": 28.559645811716717,
+    "best_epoch": 164,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 165,
+    "psnr": 28.541768074035645,
+    "best_psnr": 28.559645811716717,
+    "best_epoch": 164,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 166,
+    "psnr": 28.566738923390705,
+    "best_psnr": 28.566738923390705,
+    "best_epoch": 166,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 167,
+    "psnr": 28.550224781036377,
+    "best_psnr": 28.566738923390705,
+    "best_epoch": 166,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 168,
+    "psnr": 28.562119166056316,
+    "best_psnr": 28.566738923390705,
+    "best_epoch": 166,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 169,
+    "psnr": 28.55828841527303,
+    "best_psnr": 28.566738923390705,
+    "best_epoch": 166,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 170,
+    "psnr": 28.563456535339355,
+    "best_psnr": 28.566738923390705,
+    "best_epoch": 166,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 171,
+    "psnr": 28.572997728983562,
+    "best_psnr": 28.572997728983562,
+    "best_epoch": 171,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 172,
+    "psnr": 28.59159056345622,
+    "best_psnr": 28.59159056345622,
+    "best_epoch": 172,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 173,
+    "psnr": 28.584748427073162,
+    "best_psnr": 28.59159056345622,
+    "best_epoch": 172,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 174,
+    "psnr": 28.593763033548992,
+    "best_psnr": 28.593763033548992,
+    "best_epoch": 174,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 175,
+    "psnr": 28.59265406926473,
+    "best_psnr": 28.593763033548992,
+    "best_epoch": 174,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 176,
+    "psnr": 28.58319616317749,
+    "best_psnr": 28.593763033548992,
+    "best_epoch": 174,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 177,
+    "psnr": 28.599427858988445,
+    "best_psnr": 28.599427858988445,
+    "best_epoch": 177,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 178,
+    "psnr": 28.60508457819621,
+    "best_psnr": 28.60508457819621,
+    "best_epoch": 178,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 179,
+    "psnr": 28.61607281366984,
+    "best_psnr": 28.61607281366984,
+    "best_epoch": 179,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 180,
+    "psnr": 28.625477472941082,
+    "best_psnr": 28.625477472941082,
+    "best_epoch": 180,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 181,
+    "psnr": 28.597474575042725,
+    "best_psnr": 28.625477472941082,
+    "best_epoch": 180,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 182,
+    "psnr": 28.620097796122234,
+    "best_psnr": 28.625477472941082,
+    "best_epoch": 180,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 183,
+    "psnr": 28.62442684173584,
+    "best_psnr": 28.625477472941082,
+    "best_epoch": 180,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 184,
+    "psnr": 28.6229723294576,
+    "best_psnr": 28.625477472941082,
+    "best_epoch": 180,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 185,
+    "psnr": 28.6542493502299,
+    "best_psnr": 28.6542493502299,
+    "best_epoch": 185,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 186,
+    "psnr": 28.653154214223225,
+    "best_psnr": 28.6542493502299,
+    "best_epoch": 185,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 187,
+    "psnr": 28.663084824879963,
+    "best_psnr": 28.663084824879963,
+    "best_epoch": 187,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 188,
+    "psnr": 28.641147295633953,
+    "best_psnr": 28.663084824879963,
+    "best_epoch": 187,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 189,
+    "psnr": 28.656762440999348,
+    "best_psnr": 28.663084824879963,
+    "best_epoch": 187,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 190,
+    "psnr": 28.66960080464681,
+    "best_psnr": 28.66960080464681,
+    "best_epoch": 190,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 191,
+    "psnr": 28.67058563232422,
+    "best_psnr": 28.67058563232422,
+    "best_epoch": 191,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 192,
+    "psnr": 28.65457280476888,
+    "best_psnr": 28.67058563232422,
+    "best_epoch": 191,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 193,
+    "psnr": 28.663955211639404,
+    "best_psnr": 28.67058563232422,
+    "best_epoch": 191,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 194,
+    "psnr": 28.66578420003255,
+    "best_psnr": 28.67058563232422,
+    "best_epoch": 191,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 195,
+    "psnr": 28.65361452102661,
+    "best_psnr": 28.67058563232422,
+    "best_epoch": 191,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 196,
+    "psnr": 28.677452246348064,
+    "best_psnr": 28.677452246348064,
+    "best_epoch": 196,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 197,
+    "psnr": 28.685352007548016,
+    "best_psnr": 28.685352007548016,
+    "best_epoch": 197,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 198,
+    "psnr": 28.686593691507976,
+    "best_psnr": 28.686593691507976,
+    "best_epoch": 198,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 199,
+    "psnr": 28.693076451619465,
+    "best_psnr": 28.693076451619465,
+    "best_epoch": 199,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 200,
+    "psnr": 28.702964782714844,
+    "best_psnr": 28.702964782714844,
+    "best_epoch": 200,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 201,
+    "psnr": 28.68870782852173,
+    "best_psnr": 28.702964782714844,
+    "best_epoch": 200,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 202,
+    "psnr": 28.707825660705566,
+    "best_psnr": 28.707825660705566,
+    "best_epoch": 202,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 203,
+    "psnr": 28.708017826080322,
+    "best_psnr": 28.708017826080322,
+    "best_epoch": 203,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 204,
+    "psnr": 28.713150024414062,
+    "best_psnr": 28.713150024414062,
+    "best_epoch": 204,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 205,
+    "psnr": 28.719014167785645,
+    "best_psnr": 28.719014167785645,
+    "best_epoch": 205,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 206,
+    "psnr": 28.71691020329793,
+    "best_psnr": 28.719014167785645,
+    "best_epoch": 205,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 207,
+    "psnr": 28.72083632151286,
+    "best_psnr": 28.72083632151286,
+    "best_epoch": 207,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 208,
+    "psnr": 28.72745434443156,
+    "best_psnr": 28.72745434443156,
+    "best_epoch": 208,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 209,
+    "psnr": 28.74369732538859,
+    "best_psnr": 28.74369732538859,
+    "best_epoch": 209,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 210,
+    "psnr": 28.745259920756023,
+    "best_psnr": 28.745259920756023,
+    "best_epoch": 210,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 211,
+    "psnr": 28.733214219411213,
+    "best_psnr": 28.745259920756023,
+    "best_epoch": 210,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 212,
+    "psnr": 28.738118807474773,
+    "best_psnr": 28.745259920756023,
+    "best_epoch": 210,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 213,
+    "psnr": 28.73076566060384,
+    "best_psnr": 28.745259920756023,
+    "best_epoch": 210,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 214,
+    "psnr": 28.73420985539754,
+    "best_psnr": 28.745259920756023,
+    "best_epoch": 210,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 215,
+    "psnr": 28.7448468208313,
+    "best_psnr": 28.745259920756023,
+    "best_epoch": 210,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 216,
+    "psnr": 28.753849506378174,
+    "best_psnr": 28.753849506378174,
+    "best_epoch": 216,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 217,
+    "psnr": 28.766036987304688,
+    "best_psnr": 28.766036987304688,
+    "best_epoch": 217,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 218,
+    "psnr": 28.767050584157307,
+    "best_psnr": 28.767050584157307,
+    "best_epoch": 218,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 219,
+    "psnr": 28.768001238505047,
+    "best_psnr": 28.768001238505047,
+    "best_epoch": 219,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 220,
+    "psnr": 28.773457368214924,
+    "best_psnr": 28.773457368214924,
+    "best_epoch": 220,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 221,
+    "psnr": 28.790438969930012,
+    "best_psnr": 28.790438969930012,
+    "best_epoch": 221,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 222,
+    "psnr": 28.770313103993733,
+    "best_psnr": 28.790438969930012,
+    "best_epoch": 221,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 223,
+    "psnr": 28.764933745066326,
+    "best_psnr": 28.790438969930012,
+    "best_epoch": 221,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 224,
+    "psnr": 28.78847599029541,
+    "best_psnr": 28.790438969930012,
+    "best_epoch": 221,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 225,
+    "psnr": 28.783692836761475,
+    "best_psnr": 28.790438969930012,
+    "best_epoch": 221,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 226,
+    "psnr": 28.79354254404704,
+    "best_psnr": 28.79354254404704,
+    "best_epoch": 226,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 227,
+    "psnr": 28.79173485438029,
+    "best_psnr": 28.79354254404704,
+    "best_epoch": 226,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 228,
+    "psnr": 28.797682126363117,
+    "best_psnr": 28.797682126363117,
+    "best_epoch": 228,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 229,
+    "psnr": 28.82167625427246,
+    "best_psnr": 28.82167625427246,
+    "best_epoch": 229,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 230,
+    "psnr": 28.804091930389404,
+    "best_psnr": 28.82167625427246,
+    "best_epoch": 229,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 231,
+    "psnr": 28.82828442255656,
+    "best_psnr": 28.82828442255656,
+    "best_epoch": 231,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 232,
+    "psnr": 28.82808192571004,
+    "best_psnr": 28.82828442255656,
+    "best_epoch": 231,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 233,
+    "psnr": 28.843761920928955,
+    "best_psnr": 28.843761920928955,
+    "best_epoch": 233,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 234,
+    "psnr": 28.816824913024902,
+    "best_psnr": 28.843761920928955,
+    "best_epoch": 233,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 235,
+    "psnr": 28.81694237391154,
+    "best_psnr": 28.843761920928955,
+    "best_epoch": 233,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 236,
+    "psnr": 28.830780029296875,
+    "best_psnr": 28.843761920928955,
+    "best_epoch": 233,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 237,
+    "psnr": 28.823363939921062,
+    "best_psnr": 28.843761920928955,
+    "best_epoch": 233,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 238,
+    "psnr": 28.85224183400472,
+    "best_psnr": 28.85224183400472,
+    "best_epoch": 238,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 239,
+    "psnr": 28.828407764434814,
+    "best_psnr": 28.85224183400472,
+    "best_epoch": 238,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 240,
+    "psnr": 28.83905792236328,
+    "best_psnr": 28.85224183400472,
+    "best_epoch": 238,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 241,
+    "psnr": 28.779946327209473,
+    "best_psnr": 28.85224183400472,
+    "best_epoch": 238,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 242,
+    "psnr": 28.81259298324585,
+    "best_psnr": 28.85224183400472,
+    "best_epoch": 238,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 243,
+    "psnr": 28.845290342966717,
+    "best_psnr": 28.85224183400472,
+    "best_epoch": 238,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 244,
+    "psnr": 28.860443115234375,
+    "best_psnr": 28.860443115234375,
+    "best_epoch": 244,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 245,
+    "psnr": 28.836392402648926,
+    "best_psnr": 28.860443115234375,
+    "best_epoch": 244,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 246,
+    "psnr": 28.838067213694256,
+    "best_psnr": 28.860443115234375,
+    "best_epoch": 244,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 247,
+    "psnr": 28.860016345977783,
+    "best_psnr": 28.860443115234375,
+    "best_epoch": 244,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 248,
+    "psnr": 28.8578519821167,
+    "best_psnr": 28.860443115234375,
+    "best_epoch": 244,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 249,
+    "psnr": 28.866918245951336,
+    "best_psnr": 28.866918245951336,
+    "best_epoch": 249,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 250,
+    "psnr": 28.85952377319336,
+    "best_psnr": 28.866918245951336,
+    "best_epoch": 249,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 251,
+    "psnr": 28.861512660980225,
+    "best_psnr": 28.866918245951336,
+    "best_epoch": 249,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 252,
+    "psnr": 28.881479263305664,
+    "best_psnr": 28.881479263305664,
+    "best_epoch": 252,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 253,
+    "psnr": 28.8322434425354,
+    "best_psnr": 28.881479263305664,
+    "best_epoch": 252,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 254,
+    "psnr": 28.847540696461994,
+    "best_psnr": 28.881479263305664,
+    "best_epoch": 252,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 255,
+    "psnr": 28.87702290217082,
+    "best_psnr": 28.881479263305664,
+    "best_epoch": 252,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 256,
+    "psnr": 28.866443475087483,
+    "best_psnr": 28.881479263305664,
+    "best_epoch": 252,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 257,
+    "psnr": 28.876999378204346,
+    "best_psnr": 28.881479263305664,
+    "best_epoch": 252,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 258,
+    "psnr": 28.894745985666912,
+    "best_psnr": 28.894745985666912,
+    "best_epoch": 258,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 259,
+    "psnr": 28.867026805877686,
+    "best_psnr": 28.894745985666912,
+    "best_epoch": 258,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 260,
+    "psnr": 28.88960870107015,
+    "best_psnr": 28.894745985666912,
+    "best_epoch": 258,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 261,
+    "psnr": 28.882311820983887,
+    "best_psnr": 28.894745985666912,
+    "best_epoch": 258,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 262,
+    "psnr": 28.87286885579427,
+    "best_psnr": 28.894745985666912,
+    "best_epoch": 258,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 263,
+    "psnr": 28.90401315689087,
+    "best_psnr": 28.90401315689087,
+    "best_epoch": 263,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 264,
+    "psnr": 28.89283339182536,
+    "best_psnr": 28.90401315689087,
+    "best_epoch": 263,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 265,
+    "psnr": 28.898970127105713,
+    "best_psnr": 28.90401315689087,
+    "best_epoch": 263,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 266,
+    "psnr": 28.838764667510986,
+    "best_psnr": 28.90401315689087,
+    "best_epoch": 263,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 267,
+    "psnr": 28.876216411590576,
+    "best_psnr": 28.90401315689087,
+    "best_epoch": 263,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 268,
+    "psnr": 28.904434363047283,
+    "best_psnr": 28.904434363047283,
+    "best_epoch": 268,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 269,
+    "psnr": 28.911550521850586,
+    "best_psnr": 28.911550521850586,
+    "best_epoch": 269,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 270,
+    "psnr": 28.908626715342205,
+    "best_psnr": 28.911550521850586,
+    "best_epoch": 269,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 271,
+    "psnr": 28.907787164052326,
+    "best_psnr": 28.911550521850586,
+    "best_epoch": 269,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 272,
+    "psnr": 28.912128289540608,
+    "best_psnr": 28.912128289540608,
+    "best_epoch": 272,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 273,
+    "psnr": 28.935006141662598,
+    "best_psnr": 28.935006141662598,
+    "best_epoch": 273,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 274,
+    "psnr": 28.917734622955322,
+    "best_psnr": 28.935006141662598,
+    "best_epoch": 273,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 275,
+    "psnr": 28.93625529607137,
+    "best_psnr": 28.93625529607137,
+    "best_epoch": 275,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 276,
+    "psnr": 28.925590833028156,
+    "best_psnr": 28.93625529607137,
+    "best_epoch": 275,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 277,
+    "psnr": 28.93174409866333,
+    "best_psnr": 28.93625529607137,
+    "best_epoch": 275,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 278,
+    "psnr": 28.892664114634197,
+    "best_psnr": 28.93625529607137,
+    "best_epoch": 275,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 279,
+    "psnr": 28.944369475046795,
+    "best_psnr": 28.944369475046795,
+    "best_epoch": 279,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 280,
+    "psnr": 28.931209723154705,
+    "best_psnr": 28.944369475046795,
+    "best_epoch": 279,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 281,
+    "psnr": 28.92489465077718,
+    "best_psnr": 28.944369475046795,
+    "best_epoch": 279,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 282,
+    "psnr": 28.945996443430584,
+    "best_psnr": 28.945996443430584,
+    "best_epoch": 282,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 283,
+    "psnr": 28.938509623209637,
+    "best_psnr": 28.945996443430584,
+    "best_epoch": 282,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 284,
+    "psnr": 28.931604226430256,
+    "best_psnr": 28.945996443430584,
+    "best_epoch": 282,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 285,
+    "psnr": 28.942877769470215,
+    "best_psnr": 28.945996443430584,
+    "best_epoch": 282,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 286,
+    "psnr": 28.944547017415363,
+    "best_psnr": 28.945996443430584,
+    "best_epoch": 282,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 287,
+    "psnr": 28.949053923288982,
+    "best_psnr": 28.949053923288982,
+    "best_epoch": 287,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 288,
+    "psnr": 28.941317399342854,
+    "best_psnr": 28.949053923288982,
+    "best_epoch": 287,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 289,
+    "psnr": 28.969828446706135,
+    "best_psnr": 28.969828446706135,
+    "best_epoch": 289,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 290,
+    "psnr": 28.972949822743733,
+    "best_psnr": 28.972949822743733,
+    "best_epoch": 290,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 291,
+    "psnr": 28.967791716257732,
+    "best_psnr": 28.972949822743733,
+    "best_epoch": 290,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 292,
+    "psnr": 28.972890218098957,
+    "best_psnr": 28.972949822743733,
+    "best_epoch": 290,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 293,
+    "psnr": 28.954237302144367,
+    "best_psnr": 28.972949822743733,
+    "best_epoch": 290,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 294,
+    "psnr": 28.963685671488445,
+    "best_psnr": 28.972949822743733,
+    "best_epoch": 290,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 295,
+    "psnr": 28.957123279571533,
+    "best_psnr": 28.972949822743733,
+    "best_epoch": 290,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 296,
+    "psnr": 28.956266085306805,
+    "best_psnr": 28.972949822743733,
+    "best_epoch": 290,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 297,
+    "psnr": 28.9683092435201,
+    "best_psnr": 28.972949822743733,
+    "best_epoch": 290,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 298,
+    "psnr": 28.97887929280599,
+    "best_psnr": 28.97887929280599,
+    "best_epoch": 298,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 299,
+    "psnr": 28.938542524973553,
+    "best_psnr": 28.97887929280599,
+    "best_epoch": 298,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 300,
+    "psnr": 28.976775646209717,
+    "best_psnr": 28.97887929280599,
+    "best_epoch": 298,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 301,
+    "psnr": 28.990192731221516,
+    "best_psnr": 28.990192731221516,
+    "best_epoch": 301,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 302,
+    "psnr": 28.997188886006672,
+    "best_psnr": 28.997188886006672,
+    "best_epoch": 302,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 303,
+    "psnr": 28.98512363433838,
+    "best_psnr": 28.997188886006672,
+    "best_epoch": 302,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 304,
+    "psnr": 28.998932202657063,
+    "best_psnr": 28.998932202657063,
+    "best_epoch": 304,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 305,
+    "psnr": 28.997139771779377,
+    "best_psnr": 28.998932202657063,
+    "best_epoch": 304,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 306,
+    "psnr": 28.988895734151203,
+    "best_psnr": 28.998932202657063,
+    "best_epoch": 304,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 307,
+    "psnr": 28.993030230204266,
+    "best_psnr": 28.998932202657063,
+    "best_epoch": 304,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 308,
+    "psnr": 28.986359755198162,
+    "best_psnr": 28.998932202657063,
+    "best_epoch": 304,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 309,
+    "psnr": 29.007744153340656,
+    "best_psnr": 29.007744153340656,
+    "best_epoch": 309,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 310,
+    "psnr": 29.00161536534627,
+    "best_psnr": 29.007744153340656,
+    "best_epoch": 309,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 311,
+    "psnr": 28.992024421691895,
+    "best_psnr": 29.007744153340656,
+    "best_epoch": 309,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 312,
+    "psnr": 29.00637213389079,
+    "best_psnr": 29.007744153340656,
+    "best_epoch": 309,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 313,
+    "psnr": 29.01264476776123,
+    "best_psnr": 29.01264476776123,
+    "best_epoch": 313,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 314,
+    "psnr": 28.996775150299072,
+    "best_psnr": 29.01264476776123,
+    "best_epoch": 313,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 315,
+    "psnr": 29.003865559895832,
+    "best_psnr": 29.01264476776123,
+    "best_epoch": 313,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 316,
+    "psnr": 28.987657864888508,
+    "best_psnr": 29.01264476776123,
+    "best_epoch": 313,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 317,
+    "psnr": 28.99002202351888,
+    "best_psnr": 29.01264476776123,
+    "best_epoch": 313,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 318,
+    "psnr": 28.99992577234904,
+    "best_psnr": 29.01264476776123,
+    "best_epoch": 313,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 319,
+    "psnr": 29.028311888376873,
+    "best_psnr": 29.028311888376873,
+    "best_epoch": 319,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 320,
+    "psnr": 29.001248359680176,
+    "best_psnr": 29.028311888376873,
+    "best_epoch": 319,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 321,
+    "psnr": 29.00994571050008,
+    "best_psnr": 29.028311888376873,
+    "best_epoch": 319,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 322,
+    "psnr": 29.006856123606365,
+    "best_psnr": 29.028311888376873,
+    "best_epoch": 319,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 323,
+    "psnr": 29.01417891184489,
+    "best_psnr": 29.028311888376873,
+    "best_epoch": 319,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 324,
+    "psnr": 29.03163242340088,
+    "best_psnr": 29.03163242340088,
+    "best_epoch": 324,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 325,
+    "psnr": 29.034488360087078,
+    "best_psnr": 29.034488360087078,
+    "best_epoch": 325,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 326,
+    "psnr": 29.02614402770996,
+    "best_psnr": 29.034488360087078,
+    "best_epoch": 325,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 327,
+    "psnr": 29.01478322347005,
+    "best_psnr": 29.034488360087078,
+    "best_epoch": 325,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 328,
+    "psnr": 29.015466531117756,
+    "best_psnr": 29.034488360087078,
+    "best_epoch": 325,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 329,
+    "psnr": 29.01770321528117,
+    "best_psnr": 29.034488360087078,
+    "best_epoch": 325,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 330,
+    "psnr": 29.04688374201457,
+    "best_psnr": 29.04688374201457,
+    "best_epoch": 330,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 331,
+    "psnr": 29.035232067108154,
+    "best_psnr": 29.04688374201457,
+    "best_epoch": 330,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 332,
+    "psnr": 29.03783877690633,
+    "best_psnr": 29.04688374201457,
+    "best_epoch": 330,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 333,
+    "psnr": 29.037200927734375,
+    "best_psnr": 29.04688374201457,
+    "best_epoch": 330,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 334,
+    "psnr": 29.051441033681233,
+    "best_psnr": 29.051441033681233,
+    "best_epoch": 334,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 335,
+    "psnr": 29.053353786468506,
+    "best_psnr": 29.053353786468506,
+    "best_epoch": 335,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 336,
+    "psnr": 29.064735889434814,
+    "best_psnr": 29.064735889434814,
+    "best_epoch": 336,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 337,
+    "psnr": 29.07050069173177,
+    "best_psnr": 29.07050069173177,
+    "best_epoch": 337,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 338,
+    "psnr": 29.049264907836914,
+    "best_psnr": 29.07050069173177,
+    "best_epoch": 337,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 339,
+    "psnr": 29.039681911468506,
+    "best_psnr": 29.07050069173177,
+    "best_epoch": 337,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 340,
+    "psnr": 29.055467287699383,
+    "best_psnr": 29.07050069173177,
+    "best_epoch": 337,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 341,
+    "psnr": 29.05275281270345,
+    "best_psnr": 29.07050069173177,
+    "best_epoch": 337,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 342,
+    "psnr": 29.049743970235188,
+    "best_psnr": 29.07050069173177,
+    "best_epoch": 337,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 343,
+    "psnr": 29.050231615702312,
+    "best_psnr": 29.07050069173177,
+    "best_epoch": 337,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 344,
+    "psnr": 29.054937203725178,
+    "best_psnr": 29.07050069173177,
+    "best_epoch": 337,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 345,
+    "psnr": 29.074840863545734,
+    "best_psnr": 29.074840863545734,
+    "best_epoch": 345,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 346,
+    "psnr": 29.069968859354656,
+    "best_psnr": 29.074840863545734,
+    "best_epoch": 345,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 347,
+    "psnr": 29.080372015635174,
+    "best_psnr": 29.080372015635174,
+    "best_epoch": 347,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 348,
+    "psnr": 29.075727462768555,
+    "best_psnr": 29.080372015635174,
+    "best_epoch": 347,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 349,
+    "psnr": 29.081406275431316,
+    "best_psnr": 29.081406275431316,
+    "best_epoch": 349,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 350,
+    "psnr": 29.07532501220703,
+    "best_psnr": 29.081406275431316,
+    "best_epoch": 349,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 351,
+    "psnr": 29.05160888036092,
+    "best_psnr": 29.081406275431316,
+    "best_epoch": 349,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 352,
+    "psnr": 29.08467690149943,
+    "best_psnr": 29.08467690149943,
+    "best_epoch": 352,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 353,
+    "psnr": 29.08497714996338,
+    "best_psnr": 29.08497714996338,
+    "best_epoch": 353,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 354,
+    "psnr": 29.064007600148518,
+    "best_psnr": 29.08497714996338,
+    "best_epoch": 353,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 355,
+    "psnr": 29.084438800811768,
+    "best_psnr": 29.08497714996338,
+    "best_epoch": 353,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 356,
+    "psnr": 29.07512394587199,
+    "best_psnr": 29.08497714996338,
+    "best_epoch": 353,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 357,
+    "psnr": 29.090145111083984,
+    "best_psnr": 29.090145111083984,
+    "best_epoch": 357,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 358,
+    "psnr": 29.101834615071613,
+    "best_psnr": 29.101834615071613,
+    "best_epoch": 358,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 359,
+    "psnr": 29.02850850423177,
+    "best_psnr": 29.101834615071613,
+    "best_epoch": 358,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 360,
+    "psnr": 29.083849906921387,
+    "best_psnr": 29.101834615071613,
+    "best_epoch": 358,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 361,
+    "psnr": 29.08470630645752,
+    "best_psnr": 29.101834615071613,
+    "best_epoch": 358,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 362,
+    "psnr": 29.091667493184406,
+    "best_psnr": 29.101834615071613,
+    "best_epoch": 358,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 363,
+    "psnr": 29.10104465484619,
+    "best_psnr": 29.101834615071613,
+    "best_epoch": 358,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 364,
+    "psnr": 29.09861946105957,
+    "best_psnr": 29.101834615071613,
+    "best_epoch": 358,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 365,
+    "psnr": 29.098106543223064,
+    "best_psnr": 29.101834615071613,
+    "best_epoch": 358,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 366,
+    "psnr": 29.119556109110516,
+    "best_psnr": 29.119556109110516,
+    "best_epoch": 366,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 367,
+    "psnr": 29.11331303914388,
+    "best_psnr": 29.119556109110516,
+    "best_epoch": 366,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 368,
+    "psnr": 29.105182647705078,
+    "best_psnr": 29.119556109110516,
+    "best_epoch": 366,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 369,
+    "psnr": 29.117972373962402,
+    "best_psnr": 29.119556109110516,
+    "best_epoch": 366,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 370,
+    "psnr": 29.120627721150715,
+    "best_psnr": 29.120627721150715,
+    "best_epoch": 370,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 371,
+    "psnr": 29.106846650441486,
+    "best_psnr": 29.120627721150715,
+    "best_epoch": 370,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 372,
+    "psnr": 29.10910479227702,
+    "best_psnr": 29.120627721150715,
+    "best_epoch": 370,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 373,
+    "psnr": 29.14020808537801,
+    "best_psnr": 29.14020808537801,
+    "best_epoch": 373,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 374,
+    "psnr": 29.13531255722046,
+    "best_psnr": 29.14020808537801,
+    "best_epoch": 373,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 375,
+    "psnr": 29.13345177968343,
+    "best_psnr": 29.14020808537801,
+    "best_epoch": 373,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 376,
+    "psnr": 29.132578055063885,
+    "best_psnr": 29.14020808537801,
+    "best_epoch": 373,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 377,
+    "psnr": 29.15223042170207,
+    "best_psnr": 29.15223042170207,
+    "best_epoch": 377,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 378,
+    "psnr": 29.125271956125896,
+    "best_psnr": 29.15223042170207,
+    "best_epoch": 377,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 379,
+    "psnr": 29.12807289759318,
+    "best_psnr": 29.15223042170207,
+    "best_epoch": 377,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 380,
+    "psnr": 29.121448198954266,
+    "best_psnr": 29.15223042170207,
+    "best_epoch": 377,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 381,
+    "psnr": 29.133650143941242,
+    "best_psnr": 29.15223042170207,
+    "best_epoch": 377,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 382,
+    "psnr": 29.14172061284383,
+    "best_psnr": 29.15223042170207,
+    "best_epoch": 377,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 383,
+    "psnr": 29.12333329518636,
+    "best_psnr": 29.15223042170207,
+    "best_epoch": 377,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 384,
+    "psnr": 29.119615077972412,
+    "best_psnr": 29.15223042170207,
+    "best_epoch": 377,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 385,
+    "psnr": 29.11925729115804,
+    "best_psnr": 29.15223042170207,
+    "best_epoch": 377,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 386,
+    "psnr": 29.139890670776367,
+    "best_psnr": 29.15223042170207,
+    "best_epoch": 377,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 387,
+    "psnr": 29.15590810775757,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 388,
+    "psnr": 29.146330674489338,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 389,
+    "psnr": 29.097514788309734,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 390,
+    "psnr": 29.131073633829754,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 391,
+    "psnr": 29.12960894902547,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 392,
+    "psnr": 29.10371748606364,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 393,
+    "psnr": 29.12198797861735,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 394,
+    "psnr": 29.147911707560223,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 395,
+    "psnr": 29.14887285232544,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 396,
+    "psnr": 29.114476839701336,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 397,
+    "psnr": 29.15590238571167,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 398,
+    "psnr": 29.141859849294026,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 399,
+    "psnr": 29.154426097869873,
+    "best_psnr": 29.15590810775757,
+    "best_epoch": 387,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 400,
+    "psnr": 29.169036706288654,
+    "best_psnr": 29.169036706288654,
+    "best_epoch": 400,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 401,
+    "psnr": 29.165862878163654,
+    "best_psnr": 29.169036706288654,
+    "best_epoch": 400,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 402,
+    "psnr": 29.180147488911945,
+    "best_psnr": 29.180147488911945,
+    "best_epoch": 402,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 403,
+    "psnr": 29.19847234090169,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 404,
+    "psnr": 29.158397038777668,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 405,
+    "psnr": 29.17347796758016,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 406,
+    "psnr": 29.149986426035564,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 407,
+    "psnr": 29.186213811238606,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 408,
+    "psnr": 29.17610963185628,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 409,
+    "psnr": 29.16404978434245,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 410,
+    "psnr": 29.179333686828613,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 411,
+    "psnr": 29.173959891001385,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 412,
+    "psnr": 29.170745531717937,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 413,
+    "psnr": 29.173365751902264,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 414,
+    "psnr": 29.169509092966717,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 415,
+    "psnr": 29.11700439453125,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 416,
+    "psnr": 29.182127952575684,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 417,
+    "psnr": 29.18907594680786,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 418,
+    "psnr": 29.15898370742798,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 419,
+    "psnr": 29.191513379414875,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 420,
+    "psnr": 29.184234619140625,
+    "best_psnr": 29.19847234090169,
+    "best_epoch": 403,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 421,
+    "psnr": 29.210453669230144,
+    "best_psnr": 29.210453669230144,
+    "best_epoch": 421,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 422,
+    "psnr": 29.185959657033283,
+    "best_psnr": 29.210453669230144,
+    "best_epoch": 421,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 423,
+    "psnr": 29.19416348139445,
+    "best_psnr": 29.210453669230144,
+    "best_epoch": 421,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 424,
+    "psnr": 29.205488363901775,
+    "best_psnr": 29.210453669230144,
+    "best_epoch": 421,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 425,
+    "psnr": 29.210022926330566,
+    "best_psnr": 29.210453669230144,
+    "best_epoch": 421,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 426,
+    "psnr": 29.20311705271403,
+    "best_psnr": 29.210453669230144,
+    "best_epoch": 421,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 427,
+    "psnr": 29.202018578847248,
+    "best_psnr": 29.210453669230144,
+    "best_epoch": 421,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 428,
+    "psnr": 29.20744736989339,
+    "best_psnr": 29.210453669230144,
+    "best_epoch": 421,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 429,
+    "psnr": 29.20113484064738,
+    "best_psnr": 29.210453669230144,
+    "best_epoch": 421,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 430,
+    "psnr": 29.20839007695516,
+    "best_psnr": 29.210453669230144,
+    "best_epoch": 421,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 431,
+    "psnr": 29.228990872701008,
+    "best_psnr": 29.228990872701008,
+    "best_epoch": 431,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 432,
+    "psnr": 29.21609052022298,
+    "best_psnr": 29.228990872701008,
+    "best_epoch": 431,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 433,
+    "psnr": 29.21560064951579,
+    "best_psnr": 29.228990872701008,
+    "best_epoch": 431,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 434,
+    "psnr": 29.217316150665283,
+    "best_psnr": 29.228990872701008,
+    "best_epoch": 431,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 435,
+    "psnr": 29.248848120371502,
+    "best_psnr": 29.248848120371502,
+    "best_epoch": 435,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 436,
+    "psnr": 29.226836681365967,
+    "best_psnr": 29.248848120371502,
+    "best_epoch": 435,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 437,
+    "psnr": 29.228610038757324,
+    "best_psnr": 29.248848120371502,
+    "best_epoch": 435,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 438,
+    "psnr": 29.236965497334797,
+    "best_psnr": 29.248848120371502,
+    "best_epoch": 435,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 439,
+    "psnr": 29.228369394938152,
+    "best_psnr": 29.248848120371502,
+    "best_epoch": 435,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 440,
+    "psnr": 29.26220639546712,
+    "best_psnr": 29.26220639546712,
+    "best_epoch": 440,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 441,
+    "psnr": 29.2362380027771,
+    "best_psnr": 29.26220639546712,
+    "best_epoch": 440,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 442,
+    "psnr": 29.258060455322266,
+    "best_psnr": 29.26220639546712,
+    "best_epoch": 440,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 443,
+    "psnr": 29.264970620473225,
+    "best_psnr": 29.264970620473225,
+    "best_epoch": 443,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 444,
+    "psnr": 29.241437435150146,
+    "best_psnr": 29.264970620473225,
+    "best_epoch": 443,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 445,
+    "psnr": 29.246469656626385,
+    "best_psnr": 29.264970620473225,
+    "best_epoch": 443,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 446,
+    "psnr": 29.25754976272583,
+    "best_psnr": 29.264970620473225,
+    "best_epoch": 443,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 447,
+    "psnr": 29.254554907480877,
+    "best_psnr": 29.264970620473225,
+    "best_epoch": 443,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 448,
+    "psnr": 29.247716426849365,
+    "best_psnr": 29.264970620473225,
+    "best_epoch": 443,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 449,
+    "psnr": 29.26609929402669,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 450,
+    "psnr": 29.250133355458576,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 451,
+    "psnr": 29.23354736963908,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 452,
+    "psnr": 29.259342193603516,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 453,
+    "psnr": 29.23418617248535,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 454,
+    "psnr": 29.247655868530273,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 455,
+    "psnr": 29.232626756032307,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 456,
+    "psnr": 29.250619888305664,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 457,
+    "psnr": 29.22033675511678,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 458,
+    "psnr": 29.253358046213787,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 459,
+    "psnr": 29.246953169504803,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 460,
+    "psnr": 29.238021850585938,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 461,
+    "psnr": 29.244608879089355,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 462,
+    "psnr": 29.228434562683105,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 463,
+    "psnr": 29.237116018931072,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 464,
+    "psnr": 29.263691266377766,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 465,
+    "psnr": 29.246865272521973,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 466,
+    "psnr": 29.259677569071453,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 467,
+    "psnr": 29.24833408991496,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 468,
+    "psnr": 29.26155424118042,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 469,
+    "psnr": 29.25020996729533,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 470,
+    "psnr": 29.259530862172443,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 471,
+    "psnr": 29.22695239384969,
+    "best_psnr": 29.26609929402669,
+    "best_epoch": 449,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 472,
+    "psnr": 29.27122990290324,
+    "best_psnr": 29.27122990290324,
+    "best_epoch": 472,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 473,
+    "psnr": 29.287344932556152,
+    "best_psnr": 29.287344932556152,
+    "best_epoch": 473,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 474,
+    "psnr": 29.301151752471924,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 475,
+    "psnr": 29.275424162546795,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 476,
+    "psnr": 29.2740642229716,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 477,
+    "psnr": 29.283406257629395,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 478,
+    "psnr": 29.268336455027264,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 479,
+    "psnr": 29.278207619984943,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 480,
+    "psnr": 29.28148873647054,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 481,
+    "psnr": 29.274094263712566,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 482,
+    "psnr": 29.285863240559895,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 483,
+    "psnr": 29.29665184020996,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 484,
+    "psnr": 29.29170846939087,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 485,
+    "psnr": 29.28754758834839,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 486,
+    "psnr": 29.263497670491535,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 487,
+    "psnr": 29.277316729227703,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 488,
+    "psnr": 29.284072240193684,
+    "best_psnr": 29.301151752471924,
+    "best_epoch": 474,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 489,
+    "psnr": 29.313915729522705,
+    "best_psnr": 29.313915729522705,
+    "best_epoch": 489,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 490,
+    "psnr": 29.310386498769123,
+    "best_psnr": 29.313915729522705,
+    "best_epoch": 489,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 491,
+    "psnr": 29.302197456359863,
+    "best_psnr": 29.313915729522705,
+    "best_epoch": 489,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 492,
+    "psnr": 29.295189062754314,
+    "best_psnr": 29.313915729522705,
+    "best_epoch": 489,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 493,
+    "psnr": 29.297310670216877,
+    "best_psnr": 29.313915729522705,
+    "best_epoch": 489,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 494,
+    "psnr": 29.30413579940796,
+    "best_psnr": 29.313915729522705,
+    "best_epoch": 489,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 495,
+    "psnr": 29.31111701329549,
+    "best_psnr": 29.313915729522705,
+    "best_epoch": 489,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 496,
+    "psnr": 29.32286326090495,
+    "best_psnr": 29.32286326090495,
+    "best_epoch": 496,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 497,
+    "psnr": 29.3107434908549,
+    "best_psnr": 29.32286326090495,
+    "best_epoch": 496,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 498,
+    "psnr": 29.301275889078777,
+    "best_psnr": 29.32286326090495,
+    "best_epoch": 496,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 499,
+    "psnr": 29.306527455647785,
+    "best_psnr": 29.32286326090495,
+    "best_epoch": 496,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 500,
+    "psnr": 29.304816087086994,
+    "best_psnr": 29.32286326090495,
+    "best_epoch": 496,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 501,
+    "psnr": 29.31647777557373,
+    "best_psnr": 29.32286326090495,
+    "best_epoch": 496,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 502,
+    "psnr": 29.312240600585938,
+    "best_psnr": 29.32286326090495,
+    "best_epoch": 496,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 503,
+    "psnr": 29.29378906885783,
+    "best_psnr": 29.32286326090495,
+    "best_epoch": 496,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 504,
+    "psnr": 29.331190903981526,
+    "best_psnr": 29.331190903981526,
+    "best_epoch": 504,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 505,
+    "psnr": 29.310123761494953,
+    "best_psnr": 29.331190903981526,
+    "best_epoch": 504,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 506,
+    "psnr": 29.31853199005127,
+    "best_psnr": 29.331190903981526,
+    "best_epoch": 504,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 507,
+    "psnr": 29.335405985514324,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 508,
+    "psnr": 29.31397072474162,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 509,
+    "psnr": 29.307241757710774,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 510,
+    "psnr": 29.30649201075236,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 511,
+    "psnr": 29.313686688741047,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 512,
+    "psnr": 29.29266881942749,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 513,
+    "psnr": 29.2952135403951,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 514,
+    "psnr": 29.310413996378582,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 515,
+    "psnr": 29.30035098393758,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 516,
+    "psnr": 29.314684232076008,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 517,
+    "psnr": 29.324795087178547,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 518,
+    "psnr": 29.31294059753418,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 519,
+    "psnr": 29.33432372411092,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 520,
+    "psnr": 29.322283109029133,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 521,
+    "psnr": 29.323866208394367,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 522,
+    "psnr": 29.32698965072632,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 523,
+    "psnr": 29.314528306325276,
+    "best_psnr": 29.335405985514324,
+    "best_epoch": 507,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 524,
+    "psnr": 29.337825298309326,
+    "best_psnr": 29.337825298309326,
+    "best_epoch": 524,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 525,
+    "psnr": 29.319514115651447,
+    "best_psnr": 29.337825298309326,
+    "best_epoch": 524,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 526,
+    "psnr": 29.34114948908488,
+    "best_psnr": 29.34114948908488,
+    "best_epoch": 526,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 527,
+    "psnr": 29.331909974416096,
+    "best_psnr": 29.34114948908488,
+    "best_epoch": 526,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 528,
+    "psnr": 29.31825304031372,
+    "best_psnr": 29.34114948908488,
+    "best_epoch": 526,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 529,
+    "psnr": 29.33581034342448,
+    "best_psnr": 29.34114948908488,
+    "best_epoch": 526,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 530,
+    "psnr": 29.343228658040363,
+    "best_psnr": 29.343228658040363,
+    "best_epoch": 530,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 531,
+    "psnr": 29.318012078603108,
+    "best_psnr": 29.343228658040363,
+    "best_epoch": 530,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 532,
+    "psnr": 29.360976696014404,
+    "best_psnr": 29.360976696014404,
+    "best_epoch": 532,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 533,
+    "psnr": 29.331990400950115,
+    "best_psnr": 29.360976696014404,
+    "best_epoch": 532,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 534,
+    "psnr": 29.330227216084797,
+    "best_psnr": 29.360976696014404,
+    "best_epoch": 532,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 535,
+    "psnr": 29.327380816141766,
+    "best_psnr": 29.360976696014404,
+    "best_epoch": 532,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 536,
+    "psnr": 29.34102487564087,
+    "best_psnr": 29.360976696014404,
+    "best_epoch": 532,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 537,
+    "psnr": 29.33730411529541,
+    "best_psnr": 29.360976696014404,
+    "best_epoch": 532,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 538,
+    "psnr": 29.358421484629314,
+    "best_psnr": 29.360976696014404,
+    "best_epoch": 532,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 539,
+    "psnr": 29.34913682937622,
+    "best_psnr": 29.360976696014404,
+    "best_epoch": 532,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 540,
+    "psnr": 29.317431926727295,
+    "best_psnr": 29.360976696014404,
+    "best_epoch": 532,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 541,
+    "psnr": 29.34799273808797,
+    "best_psnr": 29.360976696014404,
+    "best_epoch": 532,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 542,
+    "psnr": 29.361224969228108,
+    "best_psnr": 29.361224969228108,
+    "best_epoch": 542,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 543,
+    "psnr": 29.374763011932373,
+    "best_psnr": 29.374763011932373,
+    "best_epoch": 543,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 544,
+    "psnr": 29.368489583333332,
+    "best_psnr": 29.374763011932373,
+    "best_epoch": 543,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 545,
+    "psnr": 29.380287011464436,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 546,
+    "psnr": 29.36888615290324,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 547,
+    "psnr": 29.337900320688885,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 548,
+    "psnr": 29.339491367340088,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 549,
+    "psnr": 29.358803908030193,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 550,
+    "psnr": 29.340835412343342,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 551,
+    "psnr": 29.350497722625732,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 552,
+    "psnr": 29.34532086054484,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 553,
+    "psnr": 29.350587685902912,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 554,
+    "psnr": 29.36591911315918,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 555,
+    "psnr": 29.350794633229572,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 556,
+    "psnr": 29.351606845855713,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 557,
+    "psnr": 29.35413471857707,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 558,
+    "psnr": 29.330470085144043,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 559,
+    "psnr": 29.323864618937176,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 560,
+    "psnr": 29.346333344777424,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 561,
+    "psnr": 29.368704795837402,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 562,
+    "psnr": 29.307343006134033,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 563,
+    "psnr": 29.35345474878947,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 564,
+    "psnr": 29.32631540298462,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 565,
+    "psnr": 29.31528393427531,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 566,
+    "psnr": 29.326865514119465,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 567,
+    "psnr": 29.36756467819214,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 568,
+    "psnr": 29.35769271850586,
+    "best_psnr": 29.380287011464436,
+    "best_epoch": 545,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 569,
+    "psnr": 29.39649788538615,
+    "best_psnr": 29.39649788538615,
+    "best_epoch": 569,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 570,
+    "psnr": 29.389243920644123,
+    "best_psnr": 29.39649788538615,
+    "best_epoch": 569,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 571,
+    "psnr": 29.3720703125,
+    "best_psnr": 29.39649788538615,
+    "best_epoch": 569,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 572,
+    "psnr": 29.37825107574463,
+    "best_psnr": 29.39649788538615,
+    "best_epoch": 569,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 573,
+    "psnr": 29.378419717152912,
+    "best_psnr": 29.39649788538615,
+    "best_epoch": 569,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 574,
+    "psnr": 29.39790455500285,
+    "best_psnr": 29.39790455500285,
+    "best_epoch": 574,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 575,
+    "psnr": 29.368966102600098,
+    "best_psnr": 29.39790455500285,
+    "best_epoch": 574,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 576,
+    "psnr": 29.360075791676838,
+    "best_psnr": 29.39790455500285,
+    "best_epoch": 574,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 577,
+    "psnr": 29.394490242004395,
+    "best_psnr": 29.39790455500285,
+    "best_epoch": 574,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 578,
+    "psnr": 29.38184404373169,
+    "best_psnr": 29.39790455500285,
+    "best_epoch": 574,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 579,
+    "psnr": 29.379687468210857,
+    "best_psnr": 29.39790455500285,
+    "best_epoch": 574,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 580,
+    "psnr": 29.388221263885498,
+    "best_psnr": 29.39790455500285,
+    "best_epoch": 574,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 581,
+    "psnr": 29.401140848795574,
+    "best_psnr": 29.401140848795574,
+    "best_epoch": 581,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 582,
+    "psnr": 29.337342898050945,
+    "best_psnr": 29.401140848795574,
+    "best_epoch": 581,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 583,
+    "psnr": 29.38959503173828,
+    "best_psnr": 29.401140848795574,
+    "best_epoch": 581,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 584,
+    "psnr": 29.395201047261555,
+    "best_psnr": 29.401140848795574,
+    "best_epoch": 581,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 585,
+    "psnr": 29.384210745493572,
+    "best_psnr": 29.401140848795574,
+    "best_epoch": 581,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 586,
+    "psnr": 29.42431926727295,
+    "best_psnr": 29.42431926727295,
+    "best_epoch": 586,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 587,
+    "psnr": 29.413928349812824,
+    "best_psnr": 29.42431926727295,
+    "best_epoch": 586,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 588,
+    "psnr": 29.416024208068848,
+    "best_psnr": 29.42431926727295,
+    "best_epoch": 586,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 589,
+    "psnr": 29.41654396057129,
+    "best_psnr": 29.42431926727295,
+    "best_epoch": 586,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 590,
+    "psnr": 29.444865544637043,
+    "best_psnr": 29.444865544637043,
+    "best_epoch": 590,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 591,
+    "psnr": 29.438649972279865,
+    "best_psnr": 29.444865544637043,
+    "best_epoch": 590,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 592,
+    "psnr": 29.426222960154217,
+    "best_psnr": 29.444865544637043,
+    "best_epoch": 590,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 593,
+    "psnr": 29.411736011505127,
+    "best_psnr": 29.444865544637043,
+    "best_epoch": 590,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 594,
+    "psnr": 29.412309646606445,
+    "best_psnr": 29.444865544637043,
+    "best_epoch": 590,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 595,
+    "psnr": 29.41844097773234,
+    "best_psnr": 29.444865544637043,
+    "best_epoch": 590,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 596,
+    "psnr": 29.470552285512287,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 597,
+    "psnr": 29.456382910410564,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 598,
+    "psnr": 29.436697959899902,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 599,
+    "psnr": 29.41236146291097,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 600,
+    "psnr": 29.41642729441325,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 601,
+    "psnr": 29.410497506459553,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 602,
+    "psnr": 29.4154470761617,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 603,
+    "psnr": 29.41281207402547,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 604,
+    "psnr": 29.435017267862957,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 605,
+    "psnr": 29.431057929992676,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 606,
+    "psnr": 29.458759943644207,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 607,
+    "psnr": 29.424877484639484,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 608,
+    "psnr": 29.433952172597248,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 609,
+    "psnr": 29.453776677449543,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 610,
+    "psnr": 29.435354868570965,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 611,
+    "psnr": 29.417533715565998,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 612,
+    "psnr": 29.407573382059734,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 613,
+    "psnr": 29.41843620936076,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 614,
+    "psnr": 29.416650136311848,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 615,
+    "psnr": 29.441758314768474,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 616,
+    "psnr": 29.39170503616333,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 617,
+    "psnr": 29.437734921773274,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 618,
+    "psnr": 29.409456094106037,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 619,
+    "psnr": 29.44691292444865,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 620,
+    "psnr": 29.435277620951336,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 621,
+    "psnr": 29.430155754089355,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 622,
+    "psnr": 29.439072450002033,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 623,
+    "psnr": 29.453335285186768,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 624,
+    "psnr": 29.45354986190796,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 625,
+    "psnr": 29.447185198465984,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 626,
+    "psnr": 29.451703866322834,
+    "best_psnr": 29.470552285512287,
+    "best_epoch": 596,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 627,
+    "psnr": 29.470885276794434,
+    "best_psnr": 29.470885276794434,
+    "best_epoch": 627,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 628,
+    "psnr": 29.467915376027424,
+    "best_psnr": 29.470885276794434,
+    "best_epoch": 627,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 629,
+    "psnr": 29.451427618662517,
+    "best_psnr": 29.470885276794434,
+    "best_epoch": 627,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 630,
+    "psnr": 29.481112480163574,
+    "best_psnr": 29.481112480163574,
+    "best_epoch": 630,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 631,
+    "psnr": 29.453392028808594,
+    "best_psnr": 29.481112480163574,
+    "best_epoch": 630,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 632,
+    "psnr": 29.434028148651123,
+    "best_psnr": 29.481112480163574,
+    "best_epoch": 630,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 633,
+    "psnr": 29.519776821136475,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 634,
+    "psnr": 29.477503935496014,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 635,
+    "psnr": 29.4456205368042,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 636,
+    "psnr": 29.453774293263752,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 637,
+    "psnr": 29.467506726582844,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 638,
+    "psnr": 29.488611698150635,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 639,
+    "psnr": 29.473490397135418,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 640,
+    "psnr": 29.454204082489014,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 641,
+    "psnr": 29.478843212127686,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 642,
+    "psnr": 29.50235414505005,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 643,
+    "psnr": 29.471372445424397,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 644,
+    "psnr": 29.48853810628255,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 645,
+    "psnr": 29.50298547744751,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 646,
+    "psnr": 29.503965854644775,
+    "best_psnr": 29.519776821136475,
+    "best_epoch": 633,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 647,
+    "psnr": 29.522666136423748,
+    "best_psnr": 29.522666136423748,
+    "best_epoch": 647,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 648,
+    "psnr": 29.524189790089924,
+    "best_psnr": 29.524189790089924,
+    "best_epoch": 648,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 649,
+    "psnr": 29.51298189163208,
+    "best_psnr": 29.524189790089924,
+    "best_epoch": 648,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 650,
+    "psnr": 29.48423449198405,
+    "best_psnr": 29.524189790089924,
+    "best_epoch": 648,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 651,
+    "psnr": 29.475558121999104,
+    "best_psnr": 29.524189790089924,
+    "best_epoch": 648,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 652,
+    "psnr": 29.515716393788654,
+    "best_psnr": 29.524189790089924,
+    "best_epoch": 648,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 653,
+    "psnr": 29.5133695602417,
+    "best_psnr": 29.524189790089924,
+    "best_epoch": 648,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 654,
+    "psnr": 29.53433020909627,
+    "best_psnr": 29.53433020909627,
+    "best_epoch": 654,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 655,
+    "psnr": 29.49208625157674,
+    "best_psnr": 29.53433020909627,
+    "best_epoch": 654,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 656,
+    "psnr": 29.49773947397868,
+    "best_psnr": 29.53433020909627,
+    "best_epoch": 654,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 657,
+    "psnr": 29.541070461273193,
+    "best_psnr": 29.541070461273193,
+    "best_epoch": 657,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 658,
+    "psnr": 29.51254940032959,
+    "best_psnr": 29.541070461273193,
+    "best_epoch": 657,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 659,
+    "psnr": 29.506216684977215,
+    "best_psnr": 29.541070461273193,
+    "best_epoch": 657,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 660,
+    "psnr": 29.508974234263103,
+    "best_psnr": 29.541070461273193,
+    "best_epoch": 657,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 661,
+    "psnr": 29.521221955617268,
+    "best_psnr": 29.541070461273193,
+    "best_epoch": 657,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 662,
+    "psnr": 29.508309364318848,
+    "best_psnr": 29.541070461273193,
+    "best_epoch": 657,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 663,
+    "psnr": 29.512440999348957,
+    "best_psnr": 29.541070461273193,
+    "best_epoch": 657,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 664,
+    "psnr": 29.544057369232178,
+    "best_psnr": 29.544057369232178,
+    "best_epoch": 664,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 665,
+    "psnr": 29.52148135503133,
+    "best_psnr": 29.544057369232178,
+    "best_epoch": 664,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 666,
+    "psnr": 29.51424551010132,
+    "best_psnr": 29.544057369232178,
+    "best_epoch": 664,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 667,
+    "psnr": 29.5355388323466,
+    "best_psnr": 29.544057369232178,
+    "best_epoch": 664,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 668,
+    "psnr": 29.519040902455647,
+    "best_psnr": 29.544057369232178,
+    "best_epoch": 664,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 669,
+    "psnr": 29.52478790283203,
+    "best_psnr": 29.544057369232178,
+    "best_epoch": 664,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 670,
+    "psnr": 29.5074938138326,
+    "best_psnr": 29.544057369232178,
+    "best_epoch": 664,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 671,
+    "psnr": 29.518648465474445,
+    "best_psnr": 29.544057369232178,
+    "best_epoch": 664,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 672,
+    "psnr": 29.55094051361084,
+    "best_psnr": 29.55094051361084,
+    "best_epoch": 672,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 673,
+    "psnr": 29.525354703267414,
+    "best_psnr": 29.55094051361084,
+    "best_epoch": 672,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 674,
+    "psnr": 29.539642016092937,
+    "best_psnr": 29.55094051361084,
+    "best_epoch": 672,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 675,
+    "psnr": 29.528837203979492,
+    "best_psnr": 29.55094051361084,
+    "best_epoch": 672,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 676,
+    "psnr": 29.535370031992596,
+    "best_psnr": 29.55094051361084,
+    "best_epoch": 672,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 677,
+    "psnr": 29.535430272420246,
+    "best_psnr": 29.55094051361084,
+    "best_epoch": 672,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 678,
+    "psnr": 29.530210653940838,
+    "best_psnr": 29.55094051361084,
+    "best_epoch": 672,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 679,
+    "psnr": 29.55446767807007,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 680,
+    "psnr": 29.53415362040202,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 681,
+    "psnr": 29.524190584818523,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 682,
+    "psnr": 29.484866778055828,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 683,
+    "psnr": 29.547478199005127,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 684,
+    "psnr": 29.5261656443278,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 685,
+    "psnr": 29.515318711598713,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 686,
+    "psnr": 29.54639132817586,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 687,
+    "psnr": 29.52370818456014,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 688,
+    "psnr": 29.523640314737957,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 689,
+    "psnr": 29.51050392786662,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 690,
+    "psnr": 29.492878754933674,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 691,
+    "psnr": 29.506622314453125,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 692,
+    "psnr": 29.54501740137736,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 693,
+    "psnr": 29.55409558614095,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 694,
+    "psnr": 29.530954360961914,
+    "best_psnr": 29.55446767807007,
+    "best_epoch": 679,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 695,
+    "psnr": 29.562216758728027,
+    "best_psnr": 29.562216758728027,
+    "best_epoch": 695,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 696,
+    "psnr": 29.549434661865234,
+    "best_psnr": 29.562216758728027,
+    "best_epoch": 695,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 697,
+    "psnr": 29.568228403727215,
+    "best_psnr": 29.568228403727215,
+    "best_epoch": 697,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 698,
+    "psnr": 29.550661087036133,
+    "best_psnr": 29.568228403727215,
+    "best_epoch": 697,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 699,
+    "psnr": 29.492236773173016,
+    "best_psnr": 29.568228403727215,
+    "best_epoch": 697,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 700,
+    "psnr": 29.533637682596844,
+    "best_psnr": 29.568228403727215,
+    "best_epoch": 697,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 701,
+    "psnr": 29.558390617370605,
+    "best_psnr": 29.568228403727215,
+    "best_epoch": 697,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 702,
+    "psnr": 29.555297374725342,
+    "best_psnr": 29.568228403727215,
+    "best_epoch": 697,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 703,
+    "psnr": 29.577509880065918,
+    "best_psnr": 29.577509880065918,
+    "best_epoch": 703,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 704,
+    "psnr": 29.555771668752033,
+    "best_psnr": 29.577509880065918,
+    "best_epoch": 703,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 705,
+    "psnr": 29.553258101145428,
+    "best_psnr": 29.577509880065918,
+    "best_epoch": 703,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 706,
+    "psnr": 29.5515554745992,
+    "best_psnr": 29.577509880065918,
+    "best_epoch": 703,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 707,
+    "psnr": 29.56975221633911,
+    "best_psnr": 29.577509880065918,
+    "best_epoch": 703,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 708,
+    "psnr": 29.577114741007488,
+    "best_psnr": 29.577509880065918,
+    "best_epoch": 703,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 709,
+    "psnr": 29.564091205596924,
+    "best_psnr": 29.577509880065918,
+    "best_epoch": 703,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 710,
+    "psnr": 29.577068487803142,
+    "best_psnr": 29.577509880065918,
+    "best_epoch": 703,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 711,
+    "psnr": 29.58119599024455,
+    "best_psnr": 29.58119599024455,
+    "best_epoch": 711,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 712,
+    "psnr": 29.580487887064617,
+    "best_psnr": 29.58119599024455,
+    "best_epoch": 711,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 713,
+    "psnr": 29.56142584482829,
+    "best_psnr": 29.58119599024455,
+    "best_epoch": 711,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 714,
+    "psnr": 29.583311080932617,
+    "best_psnr": 29.583311080932617,
+    "best_epoch": 714,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 715,
+    "psnr": 29.5631365776062,
+    "best_psnr": 29.583311080932617,
+    "best_epoch": 714,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 716,
+    "psnr": 29.597782293955486,
+    "best_psnr": 29.597782293955486,
+    "best_epoch": 716,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 717,
+    "psnr": 29.585731347401936,
+    "best_psnr": 29.597782293955486,
+    "best_epoch": 716,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 718,
+    "psnr": 29.588083744049072,
+    "best_psnr": 29.597782293955486,
+    "best_epoch": 716,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 719,
+    "psnr": 29.58701531092326,
+    "best_psnr": 29.597782293955486,
+    "best_epoch": 716,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 720,
+    "psnr": 29.591537475585938,
+    "best_psnr": 29.597782293955486,
+    "best_epoch": 716,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 721,
+    "psnr": 29.584711869557697,
+    "best_psnr": 29.597782293955486,
+    "best_epoch": 716,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 722,
+    "psnr": 29.597073396046955,
+    "best_psnr": 29.597782293955486,
+    "best_epoch": 716,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 723,
+    "psnr": 29.607746124267578,
+    "best_psnr": 29.607746124267578,
+    "best_epoch": 723,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 724,
+    "psnr": 29.595244725545246,
+    "best_psnr": 29.607746124267578,
+    "best_epoch": 723,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 725,
+    "psnr": 29.605765501658123,
+    "best_psnr": 29.607746124267578,
+    "best_epoch": 723,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 726,
+    "psnr": 29.587281862894695,
+    "best_psnr": 29.607746124267578,
+    "best_epoch": 723,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 727,
+    "psnr": 29.6391437848409,
+    "best_psnr": 29.6391437848409,
+    "best_epoch": 727,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 728,
+    "psnr": 29.564575990041096,
+    "best_psnr": 29.6391437848409,
+    "best_epoch": 727,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 729,
+    "psnr": 29.63690757751465,
+    "best_psnr": 29.6391437848409,
+    "best_epoch": 727,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 730,
+    "psnr": 29.610096136728924,
+    "best_psnr": 29.6391437848409,
+    "best_epoch": 727,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 731,
+    "psnr": 29.617326418558758,
+    "best_psnr": 29.6391437848409,
+    "best_epoch": 727,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 732,
+    "psnr": 29.58294900258382,
+    "best_psnr": 29.6391437848409,
+    "best_epoch": 727,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 733,
+    "psnr": 29.59747091929118,
+    "best_psnr": 29.6391437848409,
+    "best_epoch": 727,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 734,
+    "psnr": 29.60555601119995,
+    "best_psnr": 29.6391437848409,
+    "best_epoch": 727,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 735,
+    "psnr": 29.606323719024658,
+    "best_psnr": 29.6391437848409,
+    "best_epoch": 727,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 736,
+    "psnr": 29.613563537597656,
+    "best_psnr": 29.6391437848409,
+    "best_epoch": 727,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 737,
+    "psnr": 29.620741367340088,
+    "best_psnr": 29.6391437848409,
+    "best_epoch": 727,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 738,
+    "psnr": 29.653215090433758,
+    "best_psnr": 29.653215090433758,
+    "best_epoch": 738,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 739,
+    "psnr": 29.66003402074178,
+    "best_psnr": 29.66003402074178,
+    "best_epoch": 739,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 740,
+    "psnr": 29.636409600575764,
+    "best_psnr": 29.66003402074178,
+    "best_epoch": 739,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 741,
+    "psnr": 29.662934462229412,
+    "best_psnr": 29.662934462229412,
+    "best_epoch": 741,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 742,
+    "psnr": 29.66729434331258,
+    "best_psnr": 29.66729434331258,
+    "best_epoch": 742,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 743,
+    "psnr": 29.675516923268635,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 744,
+    "psnr": 29.651740233103435,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 745,
+    "psnr": 29.672799110412598,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 746,
+    "psnr": 29.62185764312744,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 747,
+    "psnr": 29.598148663838703,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 748,
+    "psnr": 29.641560872395832,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 749,
+    "psnr": 29.567235469818115,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 750,
+    "psnr": 29.61558214823405,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 751,
+    "psnr": 29.629573504130047,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 752,
+    "psnr": 29.626759211222332,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 753,
+    "psnr": 29.621860027313232,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 754,
+    "psnr": 29.624391714731853,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 755,
+    "psnr": 29.634557723999023,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 756,
+    "psnr": 29.627330621083576,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 757,
+    "psnr": 29.615684350331623,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 758,
+    "psnr": 29.63861672083537,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 759,
+    "psnr": 29.615132808685303,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 760,
+    "psnr": 29.615831693013508,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 761,
+    "psnr": 29.635630925496418,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 762,
+    "psnr": 29.57439915339152,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 763,
+    "psnr": 29.61177174250285,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 764,
+    "psnr": 29.645033995310467,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 765,
+    "psnr": 29.6218163172404,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 766,
+    "psnr": 29.64648977915446,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 767,
+    "psnr": 29.6397279103597,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 768,
+    "psnr": 29.657875537872314,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 769,
+    "psnr": 29.661757628122967,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 770,
+    "psnr": 29.613799571990967,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 771,
+    "psnr": 29.601962566375732,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 772,
+    "psnr": 29.65765635172526,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 773,
+    "psnr": 29.602196216583252,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 774,
+    "psnr": 29.658766746520996,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 775,
+    "psnr": 29.63641357421875,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 776,
+    "psnr": 29.64415105183919,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 777,
+    "psnr": 29.65033022562663,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 778,
+    "psnr": 29.66769027709961,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 779,
+    "psnr": 29.651137351989746,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 780,
+    "psnr": 29.6149001121521,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 781,
+    "psnr": 29.626545270284016,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 782,
+    "psnr": 29.654892285664875,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 783,
+    "psnr": 29.63875452677409,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 784,
+    "psnr": 29.665075937906902,
+    "best_psnr": 29.675516923268635,
+    "best_epoch": 743,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 785,
+    "psnr": 29.67926025390625,
+    "best_psnr": 29.67926025390625,
+    "best_epoch": 785,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 786,
+    "psnr": 29.656131585439045,
+    "best_psnr": 29.67926025390625,
+    "best_epoch": 785,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 787,
+    "psnr": 29.642252922058105,
+    "best_psnr": 29.67926025390625,
+    "best_epoch": 785,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 788,
+    "psnr": 29.650104999542236,
+    "best_psnr": 29.67926025390625,
+    "best_epoch": 785,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 789,
+    "psnr": 29.666696707407635,
+    "best_psnr": 29.67926025390625,
+    "best_epoch": 785,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 790,
+    "psnr": 29.673537890116375,
+    "best_psnr": 29.67926025390625,
+    "best_epoch": 785,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 791,
+    "psnr": 29.695916334788006,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 792,
+    "psnr": 29.654927412668865,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 793,
+    "psnr": 29.649008909861248,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 794,
+    "psnr": 29.625198523203533,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 795,
+    "psnr": 29.66028372446696,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 796,
+    "psnr": 29.66027323404948,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 797,
+    "psnr": 29.654099464416504,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 798,
+    "psnr": 29.658140818277996,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 799,
+    "psnr": 29.65284776687622,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 800,
+    "psnr": 29.68198569615682,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 801,
+    "psnr": 29.658023198445637,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 802,
+    "psnr": 29.647549311319988,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 803,
+    "psnr": 29.663660208384197,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 804,
+    "psnr": 29.67670186360677,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 805,
+    "psnr": 29.669267018636067,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 806,
+    "psnr": 29.664939562479656,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 807,
+    "psnr": 29.666948000590008,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 808,
+    "psnr": 29.679526170094807,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 809,
+    "psnr": 29.685943603515625,
+    "best_psnr": 29.695916334788006,
+    "best_epoch": 791,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 810,
+    "psnr": 29.71126937866211,
+    "best_psnr": 29.71126937866211,
+    "best_epoch": 810,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 811,
+    "psnr": 29.6751872698466,
+    "best_psnr": 29.71126937866211,
+    "best_epoch": 810,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 812,
+    "psnr": 29.68842077255249,
+    "best_psnr": 29.71126937866211,
+    "best_epoch": 810,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 813,
+    "psnr": 29.727201620737713,
+    "best_psnr": 29.727201620737713,
+    "best_epoch": 813,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 814,
+    "psnr": 29.692156314849854,
+    "best_psnr": 29.727201620737713,
+    "best_epoch": 813,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 815,
+    "psnr": 29.707117398579914,
+    "best_psnr": 29.727201620737713,
+    "best_epoch": 813,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 816,
+    "psnr": 29.72518269220988,
+    "best_psnr": 29.727201620737713,
+    "best_epoch": 813,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 817,
+    "psnr": 29.730717817942303,
+    "best_psnr": 29.730717817942303,
+    "best_epoch": 817,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 818,
+    "psnr": 29.72516663869222,
+    "best_psnr": 29.730717817942303,
+    "best_epoch": 817,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 819,
+    "psnr": 29.70610809326172,
+    "best_psnr": 29.730717817942303,
+    "best_epoch": 817,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 820,
+    "psnr": 29.727671305338543,
+    "best_psnr": 29.730717817942303,
+    "best_epoch": 817,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 821,
+    "psnr": 29.73262659708659,
+    "best_psnr": 29.73262659708659,
+    "best_epoch": 821,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 822,
+    "psnr": 29.74142853418986,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 823,
+    "psnr": 29.690997918446858,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 824,
+    "psnr": 29.726825555165608,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 825,
+    "psnr": 29.70074987411499,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 826,
+    "psnr": 29.722808837890625,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 827,
+    "psnr": 29.7275447845459,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 828,
+    "psnr": 29.725680192311604,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 829,
+    "psnr": 29.698348999023438,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 830,
+    "psnr": 29.69561227162679,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 831,
+    "psnr": 29.733185450236004,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 832,
+    "psnr": 29.72574011484782,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 833,
+    "psnr": 29.729827562967937,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 834,
+    "psnr": 29.738019625345867,
+    "best_psnr": 29.74142853418986,
+    "best_epoch": 822,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 835,
+    "psnr": 29.744420687357586,
+    "best_psnr": 29.744420687357586,
+    "best_epoch": 835,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 836,
+    "psnr": 29.77184995015462,
+    "best_psnr": 29.77184995015462,
+    "best_epoch": 836,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 837,
+    "psnr": 29.763755003611248,
+    "best_psnr": 29.77184995015462,
+    "best_epoch": 836,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 838,
+    "psnr": 29.753040154774983,
+    "best_psnr": 29.77184995015462,
+    "best_epoch": 836,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 839,
+    "psnr": 29.754852930704754,
+    "best_psnr": 29.77184995015462,
+    "best_epoch": 836,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 840,
+    "psnr": 29.721768856048584,
+    "best_psnr": 29.77184995015462,
+    "best_epoch": 836,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 841,
+    "psnr": 29.746079285939533,
+    "best_psnr": 29.77184995015462,
+    "best_epoch": 836,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 842,
+    "psnr": 29.704002539316814,
+    "best_psnr": 29.77184995015462,
+    "best_epoch": 836,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 843,
+    "psnr": 29.72676722208659,
+    "best_psnr": 29.77184995015462,
+    "best_epoch": 836,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 844,
+    "psnr": 29.759108066558838,
+    "best_psnr": 29.77184995015462,
+    "best_epoch": 836,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 845,
+    "psnr": 29.736729780832928,
+    "best_psnr": 29.77184995015462,
+    "best_epoch": 836,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 846,
+    "psnr": 29.761890093485516,
+    "best_psnr": 29.77184995015462,
+    "best_epoch": 836,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 847,
+    "psnr": 29.78003803888957,
+    "best_psnr": 29.78003803888957,
+    "best_epoch": 847,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 848,
+    "psnr": 29.79736328125,
+    "best_psnr": 29.79736328125,
+    "best_epoch": 848,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 849,
+    "psnr": 29.78484837214152,
+    "best_psnr": 29.79736328125,
+    "best_epoch": 848,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 850,
+    "psnr": 29.74448251724243,
+    "best_psnr": 29.79736328125,
+    "best_epoch": 848,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 851,
+    "psnr": 29.745420614878338,
+    "best_psnr": 29.79736328125,
+    "best_epoch": 848,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 852,
+    "psnr": 29.77787669499715,
+    "best_psnr": 29.79736328125,
+    "best_epoch": 848,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 853,
+    "psnr": 29.769409656524658,
+    "best_psnr": 29.79736328125,
+    "best_epoch": 848,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 854,
+    "psnr": 29.779512246449787,
+    "best_psnr": 29.79736328125,
+    "best_epoch": 848,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 855,
+    "psnr": 29.761181036631267,
+    "best_psnr": 29.79736328125,
+    "best_epoch": 848,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 856,
+    "psnr": 29.77023967107137,
+    "best_psnr": 29.79736328125,
+    "best_epoch": 848,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 857,
+    "psnr": 29.772340456644695,
+    "best_psnr": 29.79736328125,
+    "best_epoch": 848,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 858,
+    "psnr": 29.775303999582928,
+    "best_psnr": 29.79736328125,
+    "best_epoch": 848,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 859,
+    "psnr": 29.798299471537273,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 860,
+    "psnr": 29.77774413426717,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 861,
+    "psnr": 29.759428183237713,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 862,
+    "psnr": 29.792609850565594,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 863,
+    "psnr": 29.793548742930096,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 864,
+    "psnr": 29.752601464589436,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 865,
+    "psnr": 29.766530990600586,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 866,
+    "psnr": 29.72790241241455,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 867,
+    "psnr": 29.750630378723145,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 868,
+    "psnr": 29.70807997385661,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 869,
+    "psnr": 29.719512303670246,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 870,
+    "psnr": 29.75699456532796,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 871,
+    "psnr": 29.792543093363445,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 872,
+    "psnr": 29.787200450897217,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 873,
+    "psnr": 29.76545063654582,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 874,
+    "psnr": 29.748852570851643,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 875,
+    "psnr": 29.770531336466473,
+    "best_psnr": 29.798299471537273,
+    "best_epoch": 859,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 876,
+    "psnr": 29.800578594207764,
+    "best_psnr": 29.800578594207764,
+    "best_epoch": 876,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 877,
+    "psnr": 29.777440547943115,
+    "best_psnr": 29.800578594207764,
+    "best_epoch": 876,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 878,
+    "psnr": 29.78420893351237,
+    "best_psnr": 29.800578594207764,
+    "best_epoch": 876,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 879,
+    "psnr": 29.78780476252238,
+    "best_psnr": 29.800578594207764,
+    "best_epoch": 876,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 880,
+    "psnr": 29.760812123616535,
+    "best_psnr": 29.800578594207764,
+    "best_epoch": 876,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 881,
+    "psnr": 29.7566655476888,
+    "best_psnr": 29.800578594207764,
+    "best_epoch": 876,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 882,
+    "psnr": 29.77601957321167,
+    "best_psnr": 29.800578594207764,
+    "best_epoch": 876,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 883,
+    "psnr": 29.784505049387615,
+    "best_psnr": 29.800578594207764,
+    "best_epoch": 876,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 884,
+    "psnr": 29.80212688446045,
+    "best_psnr": 29.80212688446045,
+    "best_epoch": 884,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 885,
+    "psnr": 29.79319127400716,
+    "best_psnr": 29.80212688446045,
+    "best_epoch": 884,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 886,
+    "psnr": 29.810250600179035,
+    "best_psnr": 29.810250600179035,
+    "best_epoch": 886,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 887,
+    "psnr": 29.801470279693604,
+    "best_psnr": 29.810250600179035,
+    "best_epoch": 886,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 888,
+    "psnr": 29.817288398742676,
+    "best_psnr": 29.817288398742676,
+    "best_epoch": 888,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 889,
+    "psnr": 29.823753992716473,
+    "best_psnr": 29.823753992716473,
+    "best_epoch": 889,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 890,
+    "psnr": 29.792901039123535,
+    "best_psnr": 29.823753992716473,
+    "best_epoch": 889,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 891,
+    "psnr": 29.7909197807312,
+    "best_psnr": 29.823753992716473,
+    "best_epoch": 889,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 892,
+    "psnr": 29.820820649464924,
+    "best_psnr": 29.823753992716473,
+    "best_epoch": 889,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 893,
+    "psnr": 29.774054050445557,
+    "best_psnr": 29.823753992716473,
+    "best_epoch": 889,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 894,
+    "psnr": 29.83291991551717,
+    "best_psnr": 29.83291991551717,
+    "best_epoch": 894,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 895,
+    "psnr": 29.810889720916748,
+    "best_psnr": 29.83291991551717,
+    "best_epoch": 894,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 896,
+    "psnr": 29.819270133972168,
+    "best_psnr": 29.83291991551717,
+    "best_epoch": 894,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 897,
+    "psnr": 29.83802032470703,
+    "best_psnr": 29.83802032470703,
+    "best_epoch": 897,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 898,
+    "psnr": 29.82783842086792,
+    "best_psnr": 29.83802032470703,
+    "best_epoch": 897,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 899,
+    "psnr": 29.78049945831299,
+    "best_psnr": 29.83802032470703,
+    "best_epoch": 897,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 900,
+    "psnr": 29.839784781138103,
+    "best_psnr": 29.839784781138103,
+    "best_epoch": 900,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 901,
+    "psnr": 29.80536762873332,
+    "best_psnr": 29.839784781138103,
+    "best_epoch": 900,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 902,
+    "psnr": 29.81346861521403,
+    "best_psnr": 29.839784781138103,
+    "best_epoch": 900,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 903,
+    "psnr": 29.809974511464436,
+    "best_psnr": 29.839784781138103,
+    "best_epoch": 900,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 904,
+    "psnr": 29.828922907511394,
+    "best_psnr": 29.839784781138103,
+    "best_epoch": 900,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 905,
+    "psnr": 29.862422784169514,
+    "best_psnr": 29.862422784169514,
+    "best_epoch": 905,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 906,
+    "psnr": 29.826064268747967,
+    "best_psnr": 29.862422784169514,
+    "best_epoch": 905,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 907,
+    "psnr": 29.827825387318928,
+    "best_psnr": 29.862422784169514,
+    "best_epoch": 905,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 908,
+    "psnr": 29.844279289245605,
+    "best_psnr": 29.862422784169514,
+    "best_epoch": 905,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 909,
+    "psnr": 29.835623423258465,
+    "best_psnr": 29.862422784169514,
+    "best_epoch": 905,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 910,
+    "psnr": 29.816819190979004,
+    "best_psnr": 29.862422784169514,
+    "best_epoch": 905,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 911,
+    "psnr": 29.819475015004475,
+    "best_psnr": 29.862422784169514,
+    "best_epoch": 905,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 912,
+    "psnr": 29.87995704015096,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 913,
+    "psnr": 29.850274721781414,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 914,
+    "psnr": 29.84331401189168,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 915,
+    "psnr": 29.809839725494385,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 916,
+    "psnr": 29.808867295583088,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 917,
+    "psnr": 29.813229242960613,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 918,
+    "psnr": 29.833352088928223,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 919,
+    "psnr": 29.840391318003338,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 920,
+    "psnr": 29.838135878245037,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 921,
+    "psnr": 29.868514696757,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 922,
+    "psnr": 29.83815399805705,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 923,
+    "psnr": 29.83311637242635,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 924,
+    "psnr": 29.83353916803996,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 925,
+    "psnr": 29.848654747009277,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 926,
+    "psnr": 29.857006231943767,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 927,
+    "psnr": 29.862173716227215,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 928,
+    "psnr": 29.875658830006916,
+    "best_psnr": 29.87995704015096,
+    "best_epoch": 912,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 929,
+    "psnr": 29.88171672821045,
+    "best_psnr": 29.88171672821045,
+    "best_epoch": 929,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 930,
+    "psnr": 29.825804392496746,
+    "best_psnr": 29.88171672821045,
+    "best_epoch": 929,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 931,
+    "psnr": 29.824188391367596,
+    "best_psnr": 29.88171672821045,
+    "best_epoch": 929,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 932,
+    "psnr": 29.841015021006267,
+    "best_psnr": 29.88171672821045,
+    "best_epoch": 929,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 933,
+    "psnr": 29.84458589553833,
+    "best_psnr": 29.88171672821045,
+    "best_epoch": 929,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 934,
+    "psnr": 29.86443583170573,
+    "best_psnr": 29.88171672821045,
+    "best_epoch": 929,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 935,
+    "psnr": 29.867517471313477,
+    "best_psnr": 29.88171672821045,
+    "best_epoch": 929,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 936,
+    "psnr": 29.86678711573283,
+    "best_psnr": 29.88171672821045,
+    "best_epoch": 929,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 937,
+    "psnr": 29.884769121805828,
+    "best_psnr": 29.884769121805828,
+    "best_epoch": 937,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 938,
+    "psnr": 29.84823528925578,
+    "best_psnr": 29.884769121805828,
+    "best_epoch": 937,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 939,
+    "psnr": 29.876509189605713,
+    "best_psnr": 29.884769121805828,
+    "best_epoch": 937,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 940,
+    "psnr": 29.874963124593098,
+    "best_psnr": 29.884769121805828,
+    "best_epoch": 937,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 941,
+    "psnr": 29.884510199228924,
+    "best_psnr": 29.884769121805828,
+    "best_epoch": 937,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 942,
+    "psnr": 29.932439645131428,
+    "best_psnr": 29.932439645131428,
+    "best_epoch": 942,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 943,
+    "psnr": 29.958316167195637,
+    "best_psnr": 29.958316167195637,
+    "best_epoch": 943,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 944,
+    "psnr": 29.91529639561971,
+    "best_psnr": 29.958316167195637,
+    "best_epoch": 943,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 945,
+    "psnr": 29.929039478302002,
+    "best_psnr": 29.958316167195637,
+    "best_epoch": 943,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 946,
+    "psnr": 29.95213810602824,
+    "best_psnr": 29.958316167195637,
+    "best_epoch": 943,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 947,
+    "psnr": 29.921208063761394,
+    "best_psnr": 29.958316167195637,
+    "best_epoch": 943,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 948,
+    "psnr": 29.899104436238606,
+    "best_psnr": 29.958316167195637,
+    "best_epoch": 943,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 949,
+    "psnr": 29.952774047851562,
+    "best_psnr": 29.958316167195637,
+    "best_epoch": 943,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 950,
+    "psnr": 29.9425474802653,
+    "best_psnr": 29.958316167195637,
+    "best_epoch": 943,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 951,
+    "psnr": 29.92613410949707,
+    "best_psnr": 29.958316167195637,
+    "best_epoch": 943,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 952,
+    "psnr": 29.980489095052082,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 953,
+    "psnr": 29.959304014841717,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 954,
+    "psnr": 29.951748212178547,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 955,
+    "psnr": 29.924714247385662,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 956,
+    "psnr": 29.911448001861572,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 957,
+    "psnr": 29.903030236562092,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 958,
+    "psnr": 29.873591740926106,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 959,
+    "psnr": 29.90950584411621,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 960,
+    "psnr": 29.907695293426514,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 961,
+    "psnr": 29.936471939086914,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 962,
+    "psnr": 29.907937049865723,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 963,
+    "psnr": 29.9306484858195,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 964,
+    "psnr": 29.919333616892498,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 965,
+    "psnr": 29.923808415730793,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 966,
+    "psnr": 29.903451442718506,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 967,
+    "psnr": 29.899260997772217,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 968,
+    "psnr": 29.917929490407307,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 969,
+    "psnr": 29.920527299245197,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 970,
+    "psnr": 29.9073912302653,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 971,
+    "psnr": 29.848901907602947,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 972,
+    "psnr": 29.95185200373332,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 973,
+    "psnr": 29.949094931284588,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 974,
+    "psnr": 29.943018913269043,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 975,
+    "psnr": 29.929852962493896,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 976,
+    "psnr": 29.944793701171875,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 977,
+    "psnr": 29.934329827626545,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 978,
+    "psnr": 29.939207235972088,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 979,
+    "psnr": 29.927991072336834,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 980,
+    "psnr": 29.90991481145223,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 981,
+    "psnr": 29.90613826115926,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 982,
+    "psnr": 29.879589557647705,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 983,
+    "psnr": 29.897576967875164,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 984,
+    "psnr": 29.862444559733074,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 985,
+    "psnr": 29.909711996714275,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 986,
+    "psnr": 29.866664091746014,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 987,
+    "psnr": 29.89065170288086,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 988,
+    "psnr": 29.90408738454183,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 989,
+    "psnr": 29.920011679331463,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 990,
+    "psnr": 29.918132146199543,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 991,
+    "psnr": 29.941187540690105,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 992,
+    "psnr": 29.916102091471355,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 993,
+    "psnr": 29.936325073242188,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 994,
+    "psnr": 29.900909741719563,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 995,
+    "psnr": 29.899290561676025,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 996,
+    "psnr": 29.955061276753742,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 997,
+    "psnr": 29.9187912940979,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 998,
+    "psnr": 29.921091556549072,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 999,
+    "psnr": 29.94589837392171,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 1000,
+    "psnr": 29.913784344991047,
+    "best_psnr": 29.980489095052082,
+    "best_epoch": 952,
+    "learning rate": 0.0001
+  }
+]
