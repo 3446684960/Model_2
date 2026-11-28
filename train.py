@@ -303,7 +303,7 @@ if __name__ == "__main__":
     parser.add_argument("--version_name", type=str, default="v0")
     parser.add_argument("--train_size", type=int, default=128)
     parser.add_argument("--msfa_size", type=int, default=4)
-    parser.add_argument("--msfa_crosstalk_sigma", type=float, default=0.0, help="Simulated MSFA Gaussian width in bands; 0 uses ideal filters")
+    parser.add_argument("--msfa_crosstalk_sigma", type=float, default=0.5, help="Simulated MSFA Gaussian width in bands; 0 uses ideal filters")
     parser.add_argument("--noise_level", nargs="+", type=float, default=[0.01, 0.05])
     parser.add_argument("--spatial_ratio", type=int, default=2)
     parser.add_argument("--num_bands", type=int, default=16)
