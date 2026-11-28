@@ -8,6 +8,10 @@ __pycache__/
 *.pth
 *_cache.pkl
 
+# Generated experiment images and logs
+*.[pP][nN][gG]
+*.[lL][oO][gG]
+
 
 # Nested comparison results, e.g. compare/UVPL/CAVE/1/result/
 /compare/**/[0-9]*/result/
