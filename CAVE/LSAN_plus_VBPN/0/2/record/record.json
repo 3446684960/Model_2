@@ -1,0 +1,142 @@
+[
+  {
+    "epoch": 1,
+    "psnr": 30.54340934753418,
+    "best_psnr": 30.54340934753418,
+    "best_epoch": 1,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 2,
+    "psnr": 31.040281931559246,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 3,
+    "psnr": 30.71571159362793,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 0.0001
+  },
+  {
+    "epoch": 4,
+    "psnr": 30.55115032196045,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 5,
+    "psnr": 30.501156171162922,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 6,
+    "psnr": 30.386834303538006,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 7,
+    "psnr": 30.340747674306233,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 8,
+    "psnr": 30.192550659179688,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 9,
+    "psnr": 30.135226408640545,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 10,
+    "psnr": 30.144925435384113,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 11,
+    "psnr": 30.20345640182495,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 12,
+    "psnr": 30.229735374450684,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 13,
+    "psnr": 30.20419708887736,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 14,
+    "psnr": 30.207813421885174,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 15,
+    "psnr": 30.160257816314697,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 16,
+    "psnr": 30.060169219970703,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 17,
+    "psnr": 30.119038263956707,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 18,
+    "psnr": 30.114824295043945,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 19,
+    "psnr": 30.150920073191326,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  },
+  {
+    "epoch": 20,
+    "psnr": 30.07514222462972,
+    "best_psnr": 31.040281931559246,
+    "best_epoch": 2,
+    "learning rate": 5e-05
+  }
+]
